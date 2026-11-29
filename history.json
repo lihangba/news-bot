@@ -1,306 +1,6 @@
 [
   {
     "source": "量子位",
-    "url_hash": "30830ca4509d4d79",
-    "title_hash": "da5cd0178d328301",
-    "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-    "url": "https://www.qbitai.com/2026/11/511779.html",
-    "summary": "还实现可变形物体操控全球首通",
-    "published_at": "2026-11-21T14:35:59+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "95b30ca62b42d4ff",
-    "title_hash": "88fba5db39079e81",
-    "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-    "url": "https://www.qbitai.com/2026/11/511570.html",
-    "summary": "专为本地部署而生",
-    "published_at": "2026-11-21T14:32:31+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "188eb957cfa64245",
-    "title_hash": "4ebf6c27167161b2",
-    "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
-    "url": "https://www.qbitai.com/2026/11/511757.html",
-    "summary": "还透露了不少训练背后的秘诀",
-    "published_at": "2026-11-21T14:30:55+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "598d990d01e3c4cf",
-    "title_hash": "8002270f759bb908",
-    "title": "米哈游发了个VLA论文",
-    "url": "https://www.qbitai.com/2026/11/511740.html",
-    "summary": "8B参数，50小时自主运行",
-    "published_at": "2026-11-21T00:25:26+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "865df8f2c20f4dc3",
-    "title_hash": "bcb844b79e851f1b",
-    "title": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
-    "url": "https://www.qbitai.com/2026/11/511722.html",
-    "summary": "美国AI音乐平台Suno宣布推出视觉创作工具Visuals",
-    "published_at": "2026-11-20T20:18:01+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "1fd01686fec441a6",
-    "title_hash": "ce2dfb82f154266c",
-    "title": "给万卡国产芯装个“超级外挂”！清华团队要造最强国产Token工厂",
-    "url": "https://www.qbitai.com/2026/11/511679.html",
-    "summary": "联合华为昇腾，五年冲刺十万卡",
-    "published_at": "2026-11-20T16:59:15+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "da6bf481d6347a81",
-    "title_hash": "cc0621ae37e99d42",
-    "title": "The Engineering Manager's role is under attack (again)",
-    "url": "https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again",
-    "summary": "Article URL: https://www.manager.dev/newsletter/the-engineering-manager-s-role-is-under-attack-again Comments URL: https://news.ycombinator.com/item?id=50597014 Points: 18 # Comments: 9",
-    "published_at": "2026-11-22T15:01:00+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e0e6f4639044a70b",
-    "title_hash": "77ca45bf11d87518",
-    "title": "Notes on the discrete Fourier transform (DFT)",
-    "url": "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/",
-    "summary": "Article URL: https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/ Comments URL: https://news.ycombinator.com/item?id=50596960 Points: 12 # Comments: 2",
-    "published_at": "2026-11-22T14:52:25+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "212b109585530bd2",
-    "title_hash": "c79f385df3742625",
-    "title": "Show HN: The Riemann Proof Handbook",
-    "url": "https://github.com/tamnd/riemann-handbook",
-    "summary": "Article URL: https://github.com/tamnd/riemann-handbook Comments URL: https://news.ycombinator.com/item?id=50596664 Points: 26 # Comments: 4",
-    "published_at": "2026-11-22T13:46:30+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ff772f090165aaae",
-    "title_hash": "72820bc5a7f0c9a6",
-    "title": "AI Supply Chain Security: What Canary Tokens Found",
-    "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
-    "summary": "Article URL: https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens Comments URL: https://news.ycombinator.com/item?id=50596511 Points: 60 # Comments: 7",
-    "published_at": "2026-11-22T13:11:43+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e2495912c5fa2d7d",
-    "title_hash": "b623c92704e33c89",
-    "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-    "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-    "summary": "Article URL: https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/ Comments URL: https://news.ycombinator.com/item?id=50596133 Points: 360 # Comments: 173",
-    "published_at": "2026-11-22T12:04:56+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b9d1c9e9c4cc8c6b",
-    "title_hash": "49d32e5aa0eed0dd",
-    "title": "Data Processing Incidents on Inference Providers",
-    "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-    "summary": "Article URL: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/ Comments URL: https://news.ycombinator.com/item?id=50595554 Points: 116 # Comments: 44",
-    "published_at": "2026-11-22T10:14:14+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b0b68d565e5c8824",
-    "title_hash": "7b525edd123beb39",
-    "title": "The Mythology of Conscious AI",
-    "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-    "summary": "Article URL: https://www.noemamag.com/the-mythology-of-conscious-ai/ Comments URL: https://news.ycombinator.com/item?id=50595537 Points: 47 # Comments: 84",
-    "published_at": "2026-11-22T10:10:02+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ac21c9fc636ff92a",
-    "title_hash": "b9455136fd9d0cce",
-    "title": "Leonida – PC Recompilation of the Xbox Version of GTA 6",
-    "url": "https://github.com/ItsNotRexed/Leonida",
-    "summary": "Article URL: https://github.com/ItsNotRexed/Leonida Comments URL: https://news.ycombinator.com/item?id=50595168 Points: 138 # Comments: 105",
-    "published_at": "2026-11-22T08:57:26+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e87c04860704351e",
-    "title_hash": "7c7ed00e682b022f",
-    "title": "Sandwich Simulator",
-    "url": "https://stulle.app/",
-    "summary": "Article URL: https://stulle.app/ Comments URL: https://news.ycombinator.com/item?id=50594911 Points: 176 # Comments: 62",
-    "published_at": "2026-11-22T08:07:59+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "f65a0c30765c2957",
-    "title_hash": "b6abbfb3a997a224",
-    "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-    "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-    "summary": "Article URL: https://github.com/sebaandrada-cell/PcapAnalyzer Comments URL: https://news.ycombinator.com/item?id=50594132 Points: 106 # Comments: 11",
-    "published_at": "2026-11-22T06:09:58+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "3f9a1420c7864ab1",
-    "title_hash": "1acaa613bb6f0161",
-    "title": "Advice for the next 100 Rust GUIs",
-    "url": "https://linebender.org/blog/next-100-guis/",
-    "summary": "Article URL: https://linebender.org/blog/next-100-guis/ Comments URL: https://news.ycombinator.com/item?id=50593737 Points: 151 # Comments: 47",
-    "published_at": "2026-11-22T05:17:53+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "463fc0d9ef3ab467",
-    "title_hash": "6dd98ca6ba78b844",
-    "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-    "url": "https://tasklet.ai/careers",
-    "summary": "Article URL: https://tasklet.ai/careers Comments URL: https://news.ycombinator.com/item?id=50593679 Points: 0 # Comments: 0",
-    "published_at": "2026-11-22T05:11:08+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "414bab6a17e87f29",
-    "title_hash": "9d5da1d03d1307fa",
-    "title": "Pandex – Official European Law for AI Agents, over MCP",
-    "url": "https://www.pandex.io",
-    "summary": "Article URL: https://www.pandex.io Comments URL: https://news.ycombinator.com/item?id=50593481 Points: 75 # Comments: 14",
-    "published_at": "2026-11-22T04:47:41+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1a6bc61cbec29813",
-    "title_hash": "9a4da4c0d20013e3",
-    "title": "Upload2Shell (CVE-2026-125396)",
-    "url": "https://pwn.ai/upload2shell",
-    "summary": "Article URL: https://pwn.ai/upload2shell Comments URL: https://news.ycombinator.com/item?id=50592097 Points: 111 # Comments: 53",
-    "published_at": "2026-11-22T02:29:29+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "6c69e97c5257c80c",
-    "title_hash": "134f0235d50f2d51",
-    "title": "Inkling-2-Mini in 5.4 GB Memory",
-    "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-    "summary": "Article URL: https://github.com/ShinMegamiBoson/lookatmyquant Comments URL: https://news.ycombinator.com/item?id=50591853 Points: 440 # Comments: 109",
-    "published_at": "2026-11-22T02:02:19+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "5b40733bb9059e79",
-    "title_hash": "a03c909c4904482d",
-    "title": "PostgreSQL Extensions in Go",
-    "url": "https://jespino.github.io/gopgext/",
-    "summary": "Article URL: https://jespino.github.io/gopgext/ Comments URL: https://news.ycombinator.com/item?id=50591260 Points: 140 # Comments: 24",
-    "published_at": "2026-11-22T01:08:04+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "73c42d2b096742f4",
-    "title_hash": "5a3234fd17049fbe",
-    "title": "Verification files for the Lean proof of the Riemann Hypothesis",
-    "url": "https://math.mit.edu/~drew/grh/",
-    "summary": "Article URL: https://math.mit.edu/~drew/grh/ Comments URL: https://news.ycombinator.com/item?id=50590441 Points: 111 # Comments: 38",
-    "published_at": "2026-11-21T23:54:34+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "d8640923d2430592",
-    "title_hash": "0a496c25ce82249e",
-    "title": "Show HN: Zero C# – C# without a runtime or GC",
-    "url": "https://onurgumus.github.io/zero-csharp/index.html",
-    "summary": "Article URL: https://onurgumus.github.io/zero-csharp/index.html Comments URL: https://news.ycombinator.com/item?id=50590279 Points: 152 # Comments: 106",
-    "published_at": "2026-11-21T23:39:09+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "bf485886c9d7da81",
-    "title_hash": "36e0b1f4cd3bec2a",
-    "title": "Lean verification of the Riemann Hypothesis",
-    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-    "summary": "Article URL: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ Comments URL: https://news.ycombinator.com/item?id=50589618 Points: 983 # Comments: 821",
-    "published_at": "2026-11-21T22:36:45+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "cf85127411206c4e",
-    "title_hash": "09b5e38943ea4a65",
-    "title": "Detonating a pile of lead azide",
-    "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
-    "summary": "Article URL: https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really Comments URL: https://news.ycombinator.com/item?id=50588982 Points: 599 # Comments: 382",
-    "published_at": "2026-11-21T21:23:14+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "7289e21f33e265e9",
-    "title_hash": "7b91b10dbda30e42",
-    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-    "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-    "published_at": "2026-11-22T05:37:10+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "8ed913cfa76c678b",
-    "title_hash": "0dbfab9d861c85bc",
-    "title": "A tale of two Nvidias",
-    "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-    "published_at": "2026-11-22T05:07:42+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "d15566b2aef3b460",
-    "title_hash": "729740a80cf64e86",
-    "title": "Here are the top AI agents that can live in your text messages",
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-    "published_at": "2026-11-22T01:00:00+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "53e893a48ca02ab2",
-    "title_hash": "f6b272c22e11a934",
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-    "published_at": "2026-11-22T00:00:00+08:00",
-    "created_at": "2026-11-22 08:18:01"
-  },
-  {
-    "source": "量子位",
     "url_hash": "6acc362de9b37440",
     "title_hash": "e88852ced8dcd220",
     "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
@@ -2818,5 +2518,335 @@
     "summary": "Article URL: https://localthunk.com/blog/balatro-timeline-3aarh Comments URL: https://news.ycombinator.com/item?id=50657346 Points: 317 # Comments: 69",
     "published_at": "2026-11-27T01:20:27+08:00",
     "created_at": "2026-11-28 09:00:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "50783689f7e9bbbc",
+    "title_hash": "df0216b0f56fe8ad",
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "url": "https://www.qbitai.com/2026/11/513721.html",
+    "summary": "腾讯AI赛马：WorkBuddy已立",
+    "published_at": "2026-11-29T14:48:54+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "ff2c732ca71c319a",
+    "title_hash": "ff399019589803f2",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "url": "https://www.qbitai.com/2026/11/513695.html",
+    "summary": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "published_at": "2026-11-29T14:37:47+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "40c14367680e93d5",
+    "title_hash": "fbbd2c42963687dc",
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "url": "https://www.qbitai.com/2026/11/513654.html",
+    "summary": "机器人也有“三折叠”了！明年量产进家庭",
+    "published_at": "2026-11-29T12:53:48+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "73d8cd4671d74bae",
+    "title_hash": "56808cde0aa4e742",
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "url": "https://www.qbitai.com/2026/11/513642.html",
+    "summary": "让安全训练持续获得新的挑战与反馈",
+    "published_at": "2026-11-29T12:23:23+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "fa760f82a8800599",
+    "title_hash": "c1eba9eb8d908f60",
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "url": "https://www.qbitai.com/2026/11/513627.html",
+    "summary": "怕是要被Claude给搅黄了",
+    "published_at": "2026-11-29T12:20:03+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "2519556643f14d4a",
+    "title_hash": "81795795f013436c",
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "url": "https://www.qbitai.com/2026/11/513611.html",
+    "summary": "马斯克：亟需反内鬼机制",
+    "published_at": "2026-11-29T11:30:12+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "c9e2ab33d788b405",
+    "title_hash": "b9520d46cffd995e",
+    "title": "200亿美元…史上最贵AI自媒体",
+    "url": "https://www.qbitai.com/2026/11/513577.html",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "published_at": "2026-11-28T22:38:56+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "9091e56914beb4dc",
+    "title_hash": "afab4e1d0267c217",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "url": "https://www.qbitai.com/2026/11/513555.html",
+    "summary": "这两天转投Gemini的有福了！",
+    "published_at": "2026-11-28T22:29:15+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "b31b4d1d92fda4da",
+    "title_hash": "b7166fa7a3825964",
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "url": "https://www.qbitai.com/2026/11/513535.html",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "published_at": "2026-11-28T22:12:50+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "99e9785f96c1ed2d",
+    "title_hash": "868e7c84b3079a39",
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "url": "https://www.qbitai.com/2026/11/513507.html",
+    "summary": "这还只是热身",
+    "published_at": "2026-11-28T20:53:02+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "370eb9b882ae75ed",
+    "title_hash": "4a615a51f15d8f1f",
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "url": "https://arxiv.org/abs/2609.37693",
+    "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 34 # Comments: 4",
+    "published_at": "2026-11-29T14:58:25+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b35dab4454485eb6",
+    "title_hash": "9cc75f8dfabe049f",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 42 # Comments: 9",
+    "published_at": "2026-11-29T13:43:28+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c9eb327bfc5e1c4d",
+    "title_hash": "5ce6f22c24d3d1e7",
+    "title": "An Update from Lapham's Quarterly",
+    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 37 # Comments: 1",
+    "published_at": "2026-11-29T13:08:56+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4c34d3e22340b644",
+    "title_hash": "dcb9f95724b83651",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 25 # Comments: 7",
+    "published_at": "2026-11-29T12:52:21+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "1fc835a1c6507a66",
+    "title_hash": "2499221f52287aea",
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 32 # Comments: 4",
+    "published_at": "2026-11-29T11:42:13+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "d170094a463a0b70",
+    "title_hash": "a02d60a81fd03732",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 252 # Comments: 70",
+    "published_at": "2026-11-29T10:24:23+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "8434007ea830c4c0",
+    "title_hash": "a85d0c4f71cd5e57",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 93 # Comments: 38",
+    "published_at": "2026-11-29T09:14:32+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "7b98372ff934005f",
+    "title_hash": "ac2fb4ed57a1f062",
+    "title": "Cryptography Incident Review Group",
+    "url": "https://cirg.org/",
+    "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 63 # Comments: 29",
+    "published_at": "2026-11-29T09:10:45+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "ee50829757f41864",
+    "title_hash": "3c3ce06f8e9ec35b",
+    "title": "Lua as a Query Language",
+    "url": "https://remy.wang/blog/lua-ql.html",
+    "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 68 # Comments: 17",
+    "published_at": "2026-11-29T08:09:06+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2b64f422fe087af0",
+    "title_hash": "d2958509b5dd3d8e",
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 77 # Comments: 13",
+    "published_at": "2026-11-29T06:39:20+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "76cb8a6d545b0cd1",
+    "title_hash": "e2eb260b335c27b0",
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 302 # Comments: 137",
+    "published_at": "2026-11-29T06:12:15+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "495c1e50cf81b3ab",
+    "title_hash": "705a9a446aba6c38",
+    "title": "The importance of understanding what the fuck is going on",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 367 # Comments: 212",
+    "published_at": "2026-11-29T05:41:36+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e8bd01b2f10bd64f",
+    "title_hash": "5c0949d37db78038",
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "url": "https://archive95.net/",
+    "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, http://www.floodgap.com/ is the only other website capable of this. I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine. More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes). I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark. Comments URL: https://news.ycombinator.com/item?id=50682132 Points: 105 # Comments: 14",
+    "published_at": "2026-11-29T05:17:51+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e03d97fc25a0e7e7",
+    "title_hash": "6848bc58b9473154",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!! Comments URL: https://news.ycombinator.com/item?id=50681616 Points: 457 # Comments: 132",
+    "published_at": "2026-11-29T04:19:37+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e85bddad496113ad",
+    "title_hash": "c6a10db34ae2af6d",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 411 # Comments: 225",
+    "published_at": "2026-11-29T04:07:37+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "88f49af7a85faae3",
+    "title_hash": "a13b1958dbc2f8b8",
+    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 193 # Comments: 122",
+    "published_at": "2026-11-29T01:53:53+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "0d396ce2e309b273",
+    "title_hash": "faee8d8e5cd42ff4",
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 238 # Comments: 91",
+    "published_at": "2026-11-29T01:12:25+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "ccbba792834f2d30",
+    "title_hash": "23775e124dc42e3e",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 816 # Comments: 329",
+    "published_at": "2026-11-28T23:55:54+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "9664a77cd54aa398",
+    "title_hash": "b128def1c5df241b",
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1318 # Comments: 485",
+    "published_at": "2026-11-28T19:51:27+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "8d14b9d68f865f13",
+    "title_hash": "f98f781c9f9ea480",
+    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+    "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "summary": "Article URL: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography Comments URL: https://news.ycombinator.com/item?id=50659844 Points: 53 # Comments: 13",
+    "published_at": "2026-11-27T05:08:12+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "61ee60a9181a882f",
+    "title_hash": "c2735e70b94e4cc9",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "published_at": "2026-11-29T04:45:00+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "c4b167f7f806b55c",
+    "title_hash": "4d863c0de22608bf",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "published_at": "2026-11-29T01:46:47+08:00",
+    "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "86dc88a31c8f86ee",
+    "title_hash": "0caba90f4222ed62",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "published_at": "2026-11-28T22:00:00+08:00",
+    "created_at": "2026-11-29 08:56:29"
   }
 ]
