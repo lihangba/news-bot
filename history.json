@@ -1,326 +1,6 @@
 [
   {
     "source": "量子位",
-    "url_hash": "6acc362de9b37440",
-    "title_hash": "e88852ced8dcd220",
-    "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-    "url": "https://www.qbitai.com/2026/11/511904.html",
-    "summary": "用葡萄糖发电控制血糖。",
-    "published_at": "2026-11-22T14:21:47+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "90f985cfcc41cdb1",
-    "title_hash": "a89e9a689d6c1e70",
-    "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-    "url": "https://www.qbitai.com/2026/11/511870.html",
-    "summary": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-    "published_at": "2026-11-22T14:03:54+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "dabcb309c16a8756",
-    "title_hash": "14582d2cc49a9792",
-    "title": "AI给乐队现场搓MV，这是黑客松还是音乐节啊",
-    "url": "https://www.qbitai.com/2026/11/511855.html",
-    "summary": "AI给乐队现场搓MV，这是黑客松还是音乐节啊",
-    "published_at": "2026-11-21T22:14:09+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "447af213922f8dc0",
-    "title_hash": "0a377cf314401c4c",
-    "title": "中国计算，走出新的登峰之路",
-    "url": "https://www.qbitai.com/2026/11/511849.html",
-    "summary": "中国计算，走出新的登峰之路",
-    "published_at": "2026-11-21T22:09:59+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "75a426b72a8d443b",
-    "title_hash": "a7f46e6e700c3686",
-    "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-    "url": "https://www.qbitai.com/2026/11/511841.html",
-    "summary": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-    "published_at": "2026-11-21T19:40:11+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "3948a5660a389e0f",
-    "title_hash": "bb68e055fbe843b8",
-    "title": "全网疯传！Grok一姐教你如何月提交3000个PR",
-    "url": "https://www.qbitai.com/2026/11/511830.html",
-    "summary": "全网疯传！Grok一姐教你如何月提交3000个PR",
-    "published_at": "2026-11-21T19:34:18+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "0aa151cffc73bd79",
-    "title_hash": "8a99882fc2c02b8b",
-    "title": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
-    "url": "https://www.qbitai.com/2026/11/511791.html",
-    "summary": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
-    "published_at": "2026-11-21T19:24:29+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "c06ab94d87845bd8",
-    "title_hash": "1d1c9fcbc8515d50",
-    "title": "极地涡旋提前崩溃令人担忧寒冬",
-    "url": "https://www.ftchinese.com/story/001111375",
-    "summary": "通常困住北极冷空气的极地涡旋出现有记录以来最早的冬季崩溃，科学家担心欧洲、北美和北亚出现极度寒冷干燥的天气，但目前影响尚不明确。",
-    "published_at": "2026-11-16T00:00:00+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "9ecf7ebe44809105",
-    "title_hash": "b61ab286d312bdf5",
-    "title": "FT社评：Anthropic将受到公开股市约束",
-    "url": "https://www.ftchinese.com/story/001111374",
-    "summary": "AI炒作背后的事实是，Anthropic等AI企业之所以要上市，是因为他们需要你的钱。这赋予投资者一种传统力量。",
-    "published_at": "2026-11-16T00:00:00+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "6f51f60e30b138d8",
-    "title_hash": "5bb00be27e2ea3cb",
-    "title": "CollectWise (YC F24) Is Hiring",
-    "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
-    "summary": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager Comments URL: https://news.ycombinator.com/item?id=50608390 Points: 0 # Comments: 0",
-    "published_at": "2026-11-23T15:01:08+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "f66d96ccd108a3f5",
-    "title_hash": "d699e6a7f6c7584d",
-    "title": "Yes, 17M lines of Lean is a lot",
-    "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/",
-    "summary": "Article URL: https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/ Comments URL: https://news.ycombinator.com/item?id=50607668 Points: 46 # Comments: 58",
-    "published_at": "2026-11-23T13:00:49+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "0e1030e633490852",
-    "title_hash": "31efb25e742e3bcc",
-    "title": "A Partial Evaluator for C",
-    "url": "https://phoenix.labri.fr/software/tempo/",
-    "summary": "Article URL: https://phoenix.labri.fr/software/tempo/ Comments URL: https://news.ycombinator.com/item?id=50607627 Points: 55 # Comments: 4",
-    "published_at": "2026-11-23T12:51:48+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b7cf04a84828baaf",
-    "title_hash": "cfa01b4b93476eef",
-    "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-    "url": "https://github.com/AFK-surf/xnulinux",
-    "summary": "Article URL: https://github.com/AFK-surf/xnulinux Comments URL: https://news.ycombinator.com/item?id=50607261 Points: 257 # Comments: 107",
-    "published_at": "2026-11-23T11:49:24+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ae472c7b7ff72c9f",
-    "title_hash": "c5ab90705c6f9bdb",
-    "title": "The New Docker: Built to Run on Trust",
-    "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-    "summary": "Article URL: https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/ Comments URL: https://news.ycombinator.com/item?id=50607194 Points: 35 # Comments: 56",
-    "published_at": "2026-11-23T11:34:29+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "9fade936af02215e",
-    "title_hash": "a82d997c71fc5ae7",
-    "title": "Treemap of the Riemann Hypothesis Lean Proof",
-    "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
-    "summary": "Article URL: https://pengowray.github.io/riemann-zeta-proof-visualizer/ Comments URL: https://news.ycombinator.com/item?id=50606499 Points: 79 # Comments: 23",
-    "published_at": "2026-11-23T09:50:23+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "eab63579d6f6bbeb",
-    "title_hash": "6a9ea0a69bed0684",
-    "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-    "url": "https://spelunkr.tv",
-    "summary": "Article URL: https://spelunkr.tv Comments URL: https://news.ycombinator.com/item?id=50606192 Points: 493 # Comments: 74",
-    "published_at": "2026-11-23T09:13:51+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "769cfa66df979933",
-    "title_hash": "29b3218af809b891",
-    "title": "What we learned operating auth for 1k APIs",
-    "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
-    "summary": "Article URL: https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/ Comments URL: https://news.ycombinator.com/item?id=50606072 Points: 41 # Comments: 6",
-    "published_at": "2026-11-23T09:01:11+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "d76d1fd47e7f903a",
-    "title_hash": "ea3f6bbdd9b1293a",
-    "title": "0rwx – A simple model of AI usage, inspired by Unix permissions",
-    "url": "https://0rwx.com/",
-    "summary": "Article URL: https://0rwx.com/ Comments URL: https://news.ycombinator.com/item?id=50605445 Points: 52 # Comments: 13",
-    "published_at": "2026-11-23T07:53:00+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "61d8127e693f0b0f",
-    "title_hash": "00952aedcc3cd260",
-    "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-    "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-    "summary": "Article URL: https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3 Comments URL: https://news.ycombinator.com/item?id=50605045 Points: 229 # Comments: 169",
-    "published_at": "2026-11-23T07:12:10+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ed521b837e0aa86c",
-    "title_hash": "606f0b881117a969",
-    "title": "GL.iNet Security Notice 2026-11-20",
-    "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
-    "summary": "Article URL: https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20 Comments URL: https://news.ycombinator.com/item?id=50604988 Points: 191 # Comments: 92",
-    "published_at": "2026-11-23T07:06:37+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7435df697c669a75",
-    "title_hash": "46039337aef57337",
-    "title": "Localcode, open source agentic coding on your Mac with one command",
-    "url": "https://github.com/mjwsolo/localcode",
-    "summary": "Article URL: https://github.com/mjwsolo/localcode Comments URL: https://news.ycombinator.com/item?id=50604540 Points: 58 # Comments: 13",
-    "published_at": "2026-11-23T06:18:48+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "27c3608cf84a2714",
-    "title_hash": "bfb72a9fa1e810fa",
-    "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-    "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
-    "summary": "Article URL: https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf Comments URL: https://news.ycombinator.com/item?id=50604472 Points: 120 # Comments: 22",
-    "published_at": "2026-11-23T06:10:58+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "746652d161cd0b58",
-    "title_hash": "6027db6e8c07fbf1",
-    "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-    "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/",
-    "summary": "Article URL: https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/ Comments URL: https://news.ycombinator.com/item?id=50604123 Points: 113 # Comments: 38",
-    "published_at": "2026-11-23T05:33:12+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "a9f7ae49b5fbd4f4",
-    "title_hash": "772b00bfd1d15d14",
-    "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-    "summary": "Article URL: https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth Comments URL: https://news.ycombinator.com/item?id=50603845 Points: 480 # Comments: 201",
-    "published_at": "2026-11-23T05:01:16+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "220d7ca6d5199dc6",
-    "title_hash": "f8f6e1efc468157f",
-    "title": "A miniature San Francisco with live buses, planes and boats",
-    "url": "https://smallsf.com/",
-    "summary": "Article URL: https://smallsf.com/ Comments URL: https://news.ycombinator.com/item?id=50603589 Points: 261 # Comments: 92",
-    "published_at": "2026-11-23T04:33:23+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "970ff241186f2f5b",
-    "title_hash": "a281b0c3d2c0956c",
-    "title": "Nyx, the Oldest Internet Service Provider",
-    "url": "https://nyx.net/",
-    "summary": "Article URL: https://nyx.net/ Comments URL: https://news.ycombinator.com/item?id=50603465 Points: 131 # Comments: 20",
-    "published_at": "2026-11-23T04:15:59+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "6529399bad0858b5",
-    "title_hash": "d0b613fc69e0ec91",
-    "title": "Assume People Are Not Interested in Your Blog Post",
-    "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/",
-    "summary": "Article URL: https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/ Comments URL: https://news.ycombinator.com/item?id=50603143 Points: 183 # Comments: 93",
-    "published_at": "2026-11-23T03:41:30+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c49fbbdea2bc1982",
-    "title_hash": "f3aa4ebb816164e8",
-    "title": "What Happened to Silicon Valley?",
-    "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
-    "summary": "Article URL: https://www.oreilly.com/radar/what-happened-to-silicon-valley/ Comments URL: https://news.ycombinator.com/item?id=50602947 Points: 638 # Comments: 340",
-    "published_at": "2026-11-23T03:20:15+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7279785142919f7c",
-    "title_hash": "8d8ebdc2add90e84",
-    "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-    "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-    "summary": "Article URL: https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife Comments URL: https://news.ycombinator.com/item?id=50602843 Points: 485 # Comments: 242",
-    "published_at": "2026-11-23T03:10:34+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "04e5e033b7998e4f",
-    "title_hash": "1534f7bd2743df8f",
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-    "published_at": "2026-11-23T09:25:53+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "90468db0d5a9c8d3",
-    "title_hash": "9b84e5773dadf46e",
-    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-    "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-    "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-    "published_at": "2026-11-23T05:14:07+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "b51af88d58d8138d",
-    "title_hash": "6e02b99b8816f2ec",
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-    "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-    "published_at": "2026-11-23T02:08:43+08:00",
-    "created_at": "2026-11-23 09:18:05"
-  },
-  {
-    "source": "量子位",
     "url_hash": "1f6b987d01cf7d18",
     "title_hash": "4c1de64245a5f9da",
     "title": "蚂蚁开源医疗健康预测模型，根据睡眠数据可预测未来六年150种疾病风险",
@@ -2848,5 +2528,415 @@
     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
     "published_at": "2026-11-28T22:00:00+08:00",
     "created_at": "2026-11-29 08:56:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "2535319bc3eee3a8",
+    "title_hash": "34d13f0c1edf3092",
+    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+    "url": "https://www.qbitai.com/2026/11/513915.html",
+    "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+    "published_at": "2026-11-30T16:37:57+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "e26139634e4b5b74",
+    "title_hash": "05bc8f33d5dd93c1",
+    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+    "url": "https://www.qbitai.com/2026/11/513878.html",
+    "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+    "published_at": "2026-11-30T15:57:12+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "e3a567ff8d08241d",
+    "title_hash": "693cf4892c3f0713",
+    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+    "url": "https://www.qbitai.com/2026/11/513872.html",
+    "summary": "加速布局国产化推理服务新赛道",
+    "published_at": "2026-11-30T15:03:30+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "cd250484835a4b00",
+    "title_hash": "e98ab0bb025a55aa",
+    "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+    "url": "https://www.qbitai.com/2026/11/513865.html",
+    "summary": "无须传统仿真器或真机，练好后直接部署",
+    "published_at": "2026-11-30T14:34:16+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "c1f496b58ca94c1d",
+    "title_hash": "981199480a90bf76",
+    "title": "马斯克围观“Claude攻破RSA”，反转了",
+    "url": "https://www.qbitai.com/2026/11/513838.html",
+    "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+    "published_at": "2026-11-30T14:06:27+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "e210335f81373558",
+    "title_hash": "0a60df1759abe5f8",
+    "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+    "url": "https://www.qbitai.com/2026/11/513824.html",
+    "summary": "AI在数学领域开无双了……",
+    "published_at": "2026-11-30T11:49:14+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "4ebbbef2251b9435",
+    "title_hash": "4d2861645ecc9e63",
+    "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+    "url": "https://www.qbitai.com/2026/11/513820.html",
+    "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+    "published_at": "2026-11-30T11:41:09+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "76697cda234fbfe2",
+    "title_hash": "ef1862623a27f30e",
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "url": "https://www.qbitai.com/2026/11/513789.html",
+    "summary": "原生货运物理AI",
+    "published_at": "2026-11-30T08:41:41+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "d70cce037ed6e126",
+    "title_hash": "9c34d119cb4f851d",
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "url": "https://www.qbitai.com/2026/11/513767.html",
+    "summary": "辍学并加入AI实验室",
+    "published_at": "2026-11-29T22:27:27+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "b44c9e89437ba001",
+    "title_hash": "07449d40b50ef0c5",
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "url": "https://www.qbitai.com/2026/11/513753.html",
+    "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "published_at": "2026-11-29T22:27:14+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "4dfaeaa06b92d2b8",
+    "title_hash": "71169b3a2a8e915c",
+    "title": "封测扩产遇专利考验 芯德上市12天遭前东家索偿",
+    "url": "https://www.ftchinese.com/story/cd92887c-2ac2-4734-bf14-d6e08c121b22",
+    "summary": "芯德半导体刚募资扩产，便遭长电先进索偿3.6亿元。若法院颁令涉案产品停产停售，或将冲击现有订单交付",
+    "published_at": "2026-11-30T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "e6c50065c1a6fade",
+    "title_hash": "b71709ea109ff4c1",
+    "title": "一周世界舆论聚焦：高市支持ICC与美国301关税对华影响",
+    "url": "https://www.ftchinese.com/story/48c79d12-5d96-4e3b-b139-8e191f00f55e",
+    "summary": "曹辛：日本支持ICC客观上反映了全球中等强国对中俄美三国元首声明不认可与不合作的态度。虽然特朗普祭起301关税大旗，但中美两国还处于需要彼此合作的阶段。",
+    "published_at": "2026-11-30T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "b04f4551690edf65",
+    "title_hash": "e7b9181f3e645681",
+    "title": "一场盛事的价值，如何衡量？",
+    "url": "https://www.ftchinese.com/story/979396b9-6569-4436-b3e0-14692d6ca7dd",
+    "summary": "卢盈瑾：政府决定一场盛事是否值得续办时，需要先分清不同的目标。以促进交易为主要目的的活动，应当考察它带来了多少新增生意；以文化传承或公共参与为重要目的的活动，则需要能够反映这些成果的证据。",
+    "published_at": "2026-11-30T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "a572fe827d42a152",
+    "title_hash": "e32a10d1cf4b1506",
+    "title": "黄仁勋不需要接班人",
+    "url": "https://www.ftchinese.com/story/31ce4643-a269-4b44-a6d3-b53463d3a0bc",
+    "summary": "陆媛：为世界上最聪明的人找到接班人，这在某种程度上有点妄自尊大。好公司和企业领袖是竞争出来的，不是培养出来的，而且这种命题是市场的噪音。",
+    "published_at": "2026-11-30T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "84f192cea0b87d9b",
+    "title_hash": "599a0fc73ccd02ef",
+    "title": "全球AI资产的重定价时刻",
+    "url": "https://www.ftchinese.com/story/56cbcd8a-1f32-41d2-bfa4-6a78cf31e63a",
+    "summary": "周俊：AI的长期前景与当前金融体系为其承担的风险，是两个需要区分评估的问题。本轮调整的实质，是市场定价锚由叙事向现金流的回归。",
+    "published_at": "2026-11-30T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "e1ba5aac14db4a49",
+    "title_hash": "ba40f5495afd3e1a",
+    "title": "从自由贸易到管理型贸易（一）",
+    "url": "https://www.ftchinese.com/story/caa29d83-a469-4bea-804b-96a705faca4d",
+    "summary": "马晓野：管理型贸易并非对自由贸易的简单否定，也不意味着回归封闭经济，而是尝试着将对等原则、产业承受能力、劳动就业调整、供应链及经济利益的协调纳入贸易治理框架。",
+    "published_at": "2026-11-29T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "7a17f34a8d3fc739",
+    "title_hash": "bd792d6c1f8df361",
+    "title": "AI时代的新岗位“FDE”如何成为抢手人才？",
+    "url": "https://www.ftchinese.com/story/372932c0-0ea3-498b-be0c-28027c796ab7",
+    "summary": "陈炳雄：对正经历转型的香港和驻港专业人士来说，FDE（前线部署工程师）是职业规划中一个更贴近市场、更具前景的选择。",
+    "published_at": "2026-11-29T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "761aea93c8545ca0",
+    "title_hash": "6f2f4ce5e2627491",
+    "title": "AI投资、规模“正确”与美股 （下）",
+    "url": "https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd",
+    "summary": "陈稻田：尽管AI投资规模巨大，但其产能严重过剩的风险并不大。投资回报率偏低是可能的，但史诗级泡沫可能性则很小。近期大事件使得美国的AI投资变得更加“正确”。",
+    "published_at": "2026-11-29T00:00:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "0bb7c26a63fa0d9d",
+    "title_hash": "b4422b5f6ac48a1e",
+    "title": "AWS Launches Quick Docs, Sheets and Slides",
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 14 # Comments: 3",
+    "published_at": "2026-11-30T17:02:38+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "992246ba962a3444",
+    "title_hash": "7473670d39f6a4e7",
+    "title": "Emulator for Symbolics XL-1200 Lisp machine",
+    "url": "https://unya.github.io/xl1200-emu/",
+    "summary": "Article URL: https://unya.github.io/xl1200-emu/ Comments URL: https://news.ycombinator.com/item?id=50695689 Points: 33 # Comments: 4",
+    "published_at": "2026-11-30T12:17:15+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "1cc5abe5ee615088",
+    "title_hash": "bab423dee07ddbba",
+    "title": "Sudoku's Hidden Rule",
+    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+    "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 228 # Comments: 102",
+    "published_at": "2026-11-30T11:49:48+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "efec9a5ccc1e4243",
+    "title_hash": "a4ce7b62a99aac52",
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 80 # Comments: 27",
+    "published_at": "2026-11-30T09:40:11+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "736bcfb92a8cdfb0",
+    "title_hash": "1ec0d0128514f622",
+    "title": "Looped Models are Fast Multi-Token Predictors",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "summary": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 101 # Comments: 15",
+    "published_at": "2026-11-30T09:08:47+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "91464efd36640cc8",
+    "title_hash": "af5047990566b81a",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 190 # Comments: 122",
+    "published_at": "2026-11-30T08:53:27+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "00ff9d8540c24f0e",
+    "title_hash": "be9c309aaab8b14b",
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "url": "https://health.clevelandclinic.org/ozempic-babies",
+    "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 230 # Comments: 195",
+    "published_at": "2026-11-30T07:42:42+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "cc1729875938751b",
+    "title_hash": "0b77fd3b08d5411a",
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 364 # Comments: 145",
+    "published_at": "2026-11-30T07:39:37+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "446750fc695c8c2f",
+    "title_hash": "a41f983fe801695d",
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 97 # Comments: 29",
+    "published_at": "2026-11-30T07:36:54+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "36e74b384e5647cc",
+    "title_hash": "96d9d7fd325a86a6",
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 187 # Comments: 77",
+    "published_at": "2026-11-30T07:36:19+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "54b9728e14f4c5fc",
+    "title_hash": "7b5dd8aff4dac383",
+    "title": "Post-quantum encryption adoption",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 269 # Comments: 128",
+    "published_at": "2026-11-30T07:31:48+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "5ce53e2da3ef14f0",
+    "title_hash": "562adc3993c9183c",
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 569 # Comments: 287",
+    "published_at": "2026-11-30T07:02:27+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "090d8ba26feb9723",
+    "title_hash": "342596ff81e44f91",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 441 # Comments: 388",
+    "published_at": "2026-11-30T03:54:02+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "092232d568cfa433",
+    "title_hash": "0b4c1706b40f2a93",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 840 # Comments: 370",
+    "published_at": "2026-11-30T02:35:02+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "97586f40cd93cb1e",
+    "title_hash": "02dc6e651492d43e",
+    "title": "Underrated reasons to be thankful VI",
+    "url": "https://dynomight.net/thanks-6/",
+    "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 189 # Comments: 62",
+    "published_at": "2026-11-30T02:03:47+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "439b21b9ccd02b53",
+    "title_hash": "0f09a2f6d9a0589b",
+    "title": "Microplastics in household dust",
+    "url": "https://idw-online.de/en/news881452",
+    "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 191 # Comments: 210",
+    "published_at": "2026-11-30T01:48:42+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "7a9742a2d62130aa",
+    "title_hash": "f719787b9eb89c8b",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 244 # Comments: 131",
+    "published_at": "2026-11-30T01:26:09+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e83e3f33e3f554d7",
+    "title_hash": "909ce15fc5f4c381",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 231 # Comments: 73",
+    "published_at": "2026-11-30T01:12:02+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "7da6459a9ff57557",
+    "title_hash": "ca42fe7f2b8ab79d",
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 409 # Comments: 101",
+    "published_at": "2026-11-30T01:02:54+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "fdc1d65e32e35fca",
+    "title_hash": "347c6da093d397be",
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 235 # Comments: 84",
+    "published_at": "2026-11-29T20:51:39+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "ae1e2b094076044e",
+    "title_hash": "c7d64c98526fb7fc",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "published_at": "2026-11-30T05:54:57+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "112d25bcea387f34",
+    "title_hash": "22a82a4d7cf00e79",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "published_at": "2026-11-30T05:29:31+08:00",
+    "created_at": "2026-11-30 10:01:59"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "6b99468b971a3e02",
+    "title_hash": "dd8f7e0fd6199003",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "published_at": "2026-11-29T23:36:00+08:00",
+    "created_at": "2026-11-30 10:01:59"
   }
 ]
