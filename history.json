@@ -1,246 +1,6 @@
 [
   {
     "source": "量子位",
-    "url_hash": "47e927e579600768",
-    "title_hash": "ad39d2f3c7a7a224",
-    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "url": "https://www.qbitai.com/2026/11/513428.html",
-    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-    "published_at": "2026-11-28T13:54:46+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "5bdd6335cec81c84",
-    "title_hash": "43f2b5e20de6320b",
-    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-    "url": "https://www.qbitai.com/2026/11/513352.html",
-    "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-    "published_at": "2026-11-27T22:07:33+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "ca65119ba78ff4f7",
-    "title_hash": "4c01882f7b42c79e",
-    "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-    "url": "https://www.qbitai.com/2026/11/513346.html",
-    "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-    "published_at": "2026-11-27T19:18:24+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "0524362702d4def7",
-    "title_hash": "87ecb9d80c1a1880",
-    "title": "台湾选举决战双北",
-    "url": "https://www.ftchinese.com/story/aa353248-5644-41cc-b8d9-0a8eceb84e71",
-    "summary": "林原：目前来看，蒋万安阵营新近采取的选举策略较为有效，阻止了“洋流”继续上涨并扩大领先优势。现阶段两人选情处于拉锯状态，非常紧绷。",
-    "published_at": "2026-11-27T00:00:00+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "3db955316c6cb492",
-    "title_hash": "4aa3996dcbddca07",
-    "title": "FastLanes: Next-gen File Format [pdf]",
-    "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-    "summary": "Article URL: https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf Comments URL: https://news.ycombinator.com/item?id=50675195 Points: 5 # Comments: 0",
-    "published_at": "2026-11-28T14:14:21+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1c749128592cff73",
-    "title_hash": "83b49fea809a003e",
-    "title": "Knuth: Moratorium on Error Reports",
-    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 48 # Comments: 14",
-    "published_at": "2026-11-28T11:49:21+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "a8ed389cf242212b",
-    "title_hash": "6f36aa82bfb9c1e3",
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "url": "https://unkernel.dev",
-    "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 249 # Comments: 46",
-    "published_at": "2026-11-28T11:19:20+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "0b3158ad3bbbac59",
-    "title_hash": "b2545570a4138190",
-    "title": "Atari Homebrew Awards Cancelled",
-    "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-    "summary": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ Comments URL: https://news.ycombinator.com/item?id=50673688 Points: 195 # Comments: 186",
-    "published_at": "2026-11-28T10:03:25+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "990f58ceeb055fd1",
-    "title_hash": "209ce28f1cf4cb98",
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 358 # Comments: 138",
-    "published_at": "2026-11-28T07:06:29+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "42fdb509ddf1b3dc",
-    "title_hash": "c951b71b23111040",
-    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-    "url": "https://tabernet.es/",
-    "summary": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 115 # Comments: 39",
-    "published_at": "2026-11-28T07:00:30+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "4a94d842c761a8d6",
-    "title_hash": "b892178b56babf5a",
-    "title": "9/UX: a Macintosh-inspired desktop for 9front",
-    "url": "https://progrium.github.io/9ux/",
-    "summary": "Article URL: https://progrium.github.io/9ux/ Comments URL: https://news.ycombinator.com/item?id=50672008 Points: 120 # Comments: 29",
-    "published_at": "2026-11-28T05:48:14+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c6ad98147159ef5c",
-    "title_hash": "8143c0fb2f29d9b2",
-    "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-    "url": "https://github.com/skeeto/prospero",
-    "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 66 # Comments: 22",
-    "published_at": "2026-11-28T04:23:14+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "48d9eacdef372ad0",
-    "title_hash": "c64d69f425e10095",
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-    "summary": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombinator.com/item?id=50670855 Points: 373 # Comments: 224",
-    "published_at": "2026-11-28T03:42:25+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "411e8c8ccbe332ed",
-    "title_hash": "a326409426197ec3",
-    "title": "Michael Nielsen took down his book on neural nets",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "summary": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 515 # Comments: 317",
-    "published_at": "2026-11-28T03:31:01+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "42b6c44ba3384d39",
-    "title_hash": "b58310c4ba5b4a17",
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "summary": "Article URL: https://github.com/convex/convex-backend-skill/issues/64 Comments URL: https://news.ycombinator.com/item?id=50669765 Points: 295 # Comments: 93",
-    "published_at": "2026-11-28T02:02:45+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "546361bbbb93f2ce",
-    "title_hash": "cbcba3a50e28dc59",
-    "title": "Show HN: DragDropMath – Learn math by feel",
-    "url": "https://dragdropmath.com/",
-    "summary": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves. I always wanted to make this, but life got in the way. Then a few weeks ago I saw declarative dragging ( https://declarative-dragging.github.io/ ) on the front page of HN and the spark came back! It took quite a few rounds to get the feel right, but I think it's close to what happens in my mind when I mentally manipulate these expressions. A few more points: - There are no ads, no trackers, no accounts (it's a static website and progress is saved in the browser cache). - Teachers can create their own problem sets, encoded in the link. - I plan to add more chapters (trigonometry, complex numbers, some calculus) but I first need to figure out the 'right' mode of interaction. - I just started working on the experience from mobile, so there may still be some rough edges there I'm curious to know what you think, if you have suggestions for content, if you spot anything that I should fix, if you have feature requests! Thank you in advance Comments URL: https://news.ycombinator.com/item?id=50669673 Points: 131 # Comments: 38",
-    "published_at": "2026-11-28T01:56:28+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ffbfe873b32cbcec",
-    "title_hash": "154a40fe26191e16",
-    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "summary": "Article URL: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer Comments URL: https://news.ycombinator.com/item?id=50668145 Points: 514 # Comments: 269",
-    "published_at": "2026-11-27T23:40:31+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c7a84157260f30ed",
-    "title_hash": "b07a4e1b05d8032b",
-    "title": "False computer-checked proofs",
-    "url": "https://cr.yp.to/proofs/falseccp.html",
-    "summary": "Article URL: https://cr.yp.to/proofs/falseccp.html Comments URL: https://news.ycombinator.com/item?id=50667989 Points: 225 # Comments: 87",
-    "published_at": "2026-11-27T23:26:09+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ff46556d3568b911",
-    "title_hash": "65212bd1f2223c8f",
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "url": "https://bouncemarket.minhanhday.com/",
-    "summary": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome. There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky. Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not. Comments URL: https://news.ycombinator.com/item?id=50667726 Points: 370 # Comments: 124",
-    "published_at": "2026-11-27T23:01:50+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1d1dee16c621017b",
-    "title_hash": "38bd00535270da31",
-    "title": "Rayshader 1.0: Exit the Matrix",
-    "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
-    "summary": "Article URL: https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html Comments URL: https://news.ycombinator.com/item?id=50667371 Points: 124 # Comments: 16",
-    "published_at": "2026-11-27T22:30:20+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7a20b37957c0dbe0",
-    "title_hash": "afcc2e25fd255010",
-    "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-    "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-    "summary": "Article URL: https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona Comments URL: https://news.ycombinator.com/item?id=50666724 Points: 50 # Comments: 6",
-    "published_at": "2026-11-27T21:30:20+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "523caa4c9a4070ab",
-    "title_hash": "48c800d6c8fd2837",
-    "title": "Citroën Hydraulic System",
-    "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "summary": "Article URL: https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html Comments URL: https://news.ycombinator.com/item?id=50662313 Points: 188 # Comments: 59",
-    "published_at": "2026-11-27T11:10:19+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "f879ffca2b443204",
-    "title_hash": "7eeeccebf0f17b1a",
-    "title": "First images of the impact of DART asteroid deflection experiment",
-    "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-    "summary": "Article URL: https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/ Comments URL: https://news.ycombinator.com/item?id=50657392 Points: 211 # Comments: 63",
-    "published_at": "2026-11-27T01:24:37+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b9e86c3e54743156",
-    "title_hash": "92bb52c2f0e9a099",
-    "title": "The Balatro Timeline",
-    "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "summary": "Article URL: https://localthunk.com/blog/balatro-timeline-3aarh Comments URL: https://news.ycombinator.com/item?id=50657346 Points: 317 # Comments: 69",
-    "published_at": "2026-11-27T01:20:27+08:00",
-    "created_at": "2026-11-28 09:00:30"
-  },
-  {
-    "source": "量子位",
     "url_hash": "50783689f7e9bbbc",
     "title_hash": "df0216b0f56fe8ad",
     "title": "腾讯AI赛马：WorkBuddy已立",
@@ -2548,5 +2308,415 @@
     "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
     "published_at": "2026-12-03T10:10:36+08:00",
     "created_at": "2026-12-04 02:08:55"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "ada3db766c6af0d6",
+    "title_hash": "fb66a030af6eaa41",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "url": "https://www.qbitai.com/2026/12/515458.html",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "published_at": "2026-12-05T15:43:14+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "136e8c6d0b066905",
+    "title_hash": "9bd768a6a63e4944",
+    "title": "最新研究：失眠怕不是缺维D了",
+    "url": "https://www.qbitai.com/2026/12/515422.html",
+    "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+    "published_at": "2026-12-05T13:18:55+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "544f425be02ce5ae",
+    "title_hash": "2c8a3ecdcd5c5fba",
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "published_at": "2026-12-05T13:16:43+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "3e737e601bcf6ef3",
+    "title_hash": "334705dffecf7765",
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "url": "https://www.qbitai.com/2026/12/515122.html",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "published_at": "2026-12-05T13:13:53+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "fa91cf383b9092f8",
+    "title_hash": "c989b76667dcc63f",
+    "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+    "url": "https://www.qbitai.com/2026/12/515109.html",
+    "summary": "AI解题就像直接抄答案",
+    "published_at": "2026-12-05T10:55:22+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "52d96a1bee239552",
+    "title_hash": "bb87e405e3d9c56f",
+    "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+    "url": "https://www.qbitai.com/2026/12/515097.html",
+    "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+    "published_at": "2026-12-05T10:22:46+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "22169084914b8c9f",
+    "title_hash": "633d82183f3eeff2",
+    "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+    "url": "https://www.qbitai.com/2026/12/515055.html",
+    "summary": "全日制博士生可获18万/年助学金",
+    "published_at": "2026-12-04T18:29:44+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "6302cdcff7f902f9",
+    "title_hash": "97e178991d50ce98",
+    "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+    "url": "https://www.qbitai.com/2026/12/515034.html",
+    "summary": "终于放大招了",
+    "published_at": "2026-12-04T16:56:51+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "60094f87bd339813",
+    "title_hash": "b26a11f0454be465",
+    "title": "坏了，现在连OpenAI也融不到钱了。。。",
+    "url": "https://www.qbitai.com/2026/12/515022.html",
+    "summary": "坏了，现在连OpenAI也融不到钱了。。。",
+    "published_at": "2026-12-04T15:51:25+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "4bb7d764de740cea",
+    "title_hash": "5769d406584ebf81",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "url": "https://www.qbitai.com/2026/12/515018.html",
+    "summary": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "published_at": "2026-12-04T14:37:47+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "195246046da85874",
+    "title_hash": "a48535b0faf41b10",
+    "title": "无人机起家　酷芯赴港考验端侧AI估值",
+    "url": "https://www.ftchinese.com/story/c81744bc-15fc-43de-bed9-9b822589c650",
+    "summary": "以无人机图传芯片为核心业务的酷芯赴港招股。随着芯片销售放量，公司收入持续增长，但经调整盈利近乎持平，逾40亿港元估值仍有待新业务支撑。",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "b24b9133696ce853",
+    "title_hash": "10a57477b680b885",
+    "title": "中俄美元首峰会的16个看点",
+    "url": "https://www.ftchinese.com/story/f85df3d3-39d1-4b36-8d54-e225247fa99b",
+    "summary": "叶胜舟：三巨头峰会实质成果不多，影响力客观存在，见面总比不见好，坦诚总比虚伪好，沟通总比对抗好。人与人、国与国之间的善意需要相互表达，相互认可，形成良性循环。",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "096a6e59e7759868",
+    "title_hash": "5dad1b9bc97613a0",
+    "title": "在英国生活多年，就能自动读懂英国公民社会吗？",
+    "url": "https://www.ftchinese.com/story/6e77fcc6-236a-42ef-b108-c4e70f1382f6",
+    "summary": "何越：英国花了十多年讨论应该让多少移民进来，如今或许也该认真讨论，如何帮助那些已经进来的人认识和参与英国公民社会。",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "b3f2eba16ed98998",
+    "title_hash": "9208db76c73e5fde",
+    "title": "数字化策略见成效　现代牙科笑逐颜开",
+    "url": "https://www.ftchinese.com/story/f2fa25b3-f80d-491e-a395-e4c2c9dd2a25",
+    "summary": "牙科产品供应商现代牙科今年前九个月的数字化解决方案病例增加27%，同期营收增长9.3%。",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "fee3a0b0e76cb466",
+    "title_hash": "7b38ca7f5c82f324",
+    "title": "AI检测乱象：传播学者从教室前线看社会信任危机",
+    "url": "https://www.ftchinese.com/story/424a7e57-7c79-41f0-8bd7-8a5ce97ddaed",
+    "summary": "苏铭恒：批评别人的作品“用AI”、“有AI味”，这个标签不但可能破坏信任，此评论本身也没有太大作用。",
+    "published_at": "2026-12-04T00:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "db4ff40ee9788d83",
+    "title_hash": "2583ba4a4a976bc1",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 66 # Comments: 12",
+    "published_at": "2026-12-05T14:44:19+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "861a5a178218dba7",
+    "title_hash": "f3f98d11e72d66a2",
+    "title": "NSA, NIST, and post-quantum cryptography",
+    "url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html Comments URL: https://news.ycombinator.com/item?id=50770896 Points: 35 # Comments: 5",
+    "published_at": "2026-12-05T14:29:36+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "cef828d679c0775f",
+    "title_hash": "6398179df7d1f7ee",
+    "title": "Pipedream Cybersecurity Incident",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 18 # Comments: 2",
+    "published_at": "2026-12-05T13:43:42+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "5c632b08e8dc8c90",
+    "title_hash": "18f0b8d02cf49084",
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 23 # Comments: 8",
+    "published_at": "2026-12-05T13:29:40+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "673653b7620c3e4e",
+    "title_hash": "10bdf301720e6671",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "url": "https://bspicesim.com/",
+    "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 86 # Comments: 28",
+    "published_at": "2026-12-05T12:52:49+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "bd3b9d155bc14b20",
+    "title_hash": "29f15a04326ef3c8",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 88 # Comments: 34",
+    "published_at": "2026-12-05T12:34:53+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "3b443485d171c2b9",
+    "title_hash": "f77313bfe778f047",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 185 # Comments: 111",
+    "published_at": "2026-12-05T09:56:13+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4b62b0f1f6eeb10d",
+    "title_hash": "35f78820b71156f8",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 110 # Comments: 44",
+    "published_at": "2026-12-05T09:48:41+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "82e48de6d5fb94d1",
+    "title_hash": "6c54f61d06f618f8",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 100 # Comments: 66",
+    "published_at": "2026-12-05T09:02:50+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4454479886117956",
+    "title_hash": "ec7fcfc9e4e06e10",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 548 # Comments: 232",
+    "published_at": "2026-12-05T08:32:42+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "430c650960e82f9a",
+    "title_hash": "4697c7c726004313",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 247 # Comments: 99",
+    "published_at": "2026-12-05T06:28:51+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "46089d677367d9b3",
+    "title_hash": "9af7971c72df77dd",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 180 # Comments: 28",
+    "published_at": "2026-12-05T06:01:24+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "662513d50a826ce6",
+    "title_hash": "59bedb6b7f214e30",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 411 # Comments: 184",
+    "published_at": "2026-12-05T05:25:29+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "a01aee818330be8c",
+    "title_hash": "142e43b7c938219e",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 167 # Comments: 85",
+    "published_at": "2026-12-05T03:32:35+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "1f57eeec6b6ee084",
+    "title_hash": "8829125b908a784e",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 219 # Comments: 142",
+    "published_at": "2026-12-05T02:12:51+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "0c179031d1f4d108",
+    "title_hash": "b81fd8e9a168ba34",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 354 # Comments: 210",
+    "published_at": "2026-12-05T02:03:19+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "8e1bfe0a38c66750",
+    "title_hash": "272841ef9774191b",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 156 # Comments: 1",
+    "published_at": "2026-12-05T02:01:59+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "cb0cb86f37bf7111",
+    "title_hash": "877fd42da88013d6",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 249 # Comments: 73",
+    "published_at": "2026-12-05T01:56:12+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "db3d99bdaa6ad524",
+    "title_hash": "169eb1396a0241d3",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 475 # Comments: 350",
+    "published_at": "2026-12-05T01:48:54+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4511ddf7ad702aac",
+    "title_hash": "a903001f2b70c929",
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 195 # Comments: 112",
+    "published_at": "2026-12-05T00:33:53+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "39c310c23ba3fb01",
+    "title_hash": "4a947c3776d968df",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "published_at": "2026-12-05T09:29:08+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "8070e13f8298167d",
+    "title_hash": "cbb98f105f335dd2",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "published_at": "2026-12-05T08:14:47+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "805c523ed4bf278e",
+    "title_hash": "f4ad41fa8460367d",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "published_at": "2026-12-05T06:07:35+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "01d91e532b58ddf3",
+    "title_hash": "1b6388ee1a67a9f0",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "published_at": "2026-12-05T05:02:42+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "d62c8719f3858e8c",
+    "title_hash": "9a1aed9fc17e90de",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "published_at": "2026-12-05T02:52:15+08:00",
+    "created_at": "2026-12-05 09:20:14"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "5be1d72e7c0eb145",
+    "title_hash": "361d51b06d3520d6",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "published_at": "2026-12-04T21:00:00+08:00",
+    "created_at": "2026-12-05 09:20:14"
   }
 ]
