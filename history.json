@@ -1,496 +1,6 @@
 [
   {
     "source": "量子位",
-    "url_hash": "4bcb50a4fcf73948",
-    "title_hash": "85b1a7b27387ee17",
-    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "url": "https://www.qbitai.com/2026/12/514404.html",
-    "summary": "万亿参数，2200 Token/s",
-    "published_at": "2026-12-02T14:22:10+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "8bd1719a33b770b1",
-    "title_hash": "b2c1052767fbd99d",
-    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "url": "https://www.qbitai.com/2026/12/514400.html",
-    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-    "published_at": "2026-12-02T14:04:44+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "2087459a2e802263",
-    "title_hash": "453de7e56dc57455",
-    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-    "url": "https://www.qbitai.com/2026/12/514391.html",
-    "summary": "12月9日，锁定MEET2027智能未来大会",
-    "published_at": "2026-12-02T11:17:08+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "753d376b7b5e6afa",
-    "title_hash": "fd1f59134c78e94b",
-    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-    "url": "https://www.qbitai.com/2026/12/514369.html",
-    "summary": "李斌：蔚来在国内还有翻倍空间",
-    "published_at": "2026-12-02T10:10:47+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "c6b238ffc17672df",
-    "title_hash": "1f016f739cc76513",
-    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-    "url": "https://www.qbitai.com/2026/12/514331.html",
-    "summary": "明年要把72颗Rubin送进太空",
-    "published_at": "2026-12-02T08:05:16+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "023ef183e2cf4b6f",
-    "title_hash": "18074d330f68d11b",
-    "title": "中英教育合作回暖的机遇与限度",
-    "url": "https://www.ftchinese.com/story/be17d5da-3307-4f91-ba7a-9e7c241bb46f",
-    "summary": "曾敬涵：如果双方主要关注招生和收费，而教师的持续参与、共同研究及学生的跨境体验不足，教育合作对于社会相互理解的贡献就会受到限制。",
-    "published_at": "2026-12-02T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "20bc48a7997cdbfd",
-    "title_hash": "0412f8d5283d3f17",
-    "title": "万物新生借“不止回收 严选二手”新战略保持强劲增长",
-    "url": "https://www.ftchinese.com/story/c05abbaa-6033-407c-a363-436397aa8a99",
-    "summary": "经过四年的探索尝试，这家电子产品回收企业大举发力，将品牌延伸至其他品类。",
-    "published_at": "2026-12-02T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "6b330f670e8fab78",
-    "title_hash": "af08b75f6d3b03de",
-    "title": "特朗普稀土外交取得了哪些成效？",
-    "url": "https://www.ftchinese.com/story/8de3f889-2c14-4365-8a1a-0fd30857c5a2",
-    "summary": "稀土博弈是一场长周期竞赛，短期的联盟扩张和技术追赶值得重视，但最终决定长期竞争力的，是谁能够在漫长周期里持续稳定、低成本、可持续地输出高质量稀土材料与配套产品。",
-    "published_at": "2026-12-02T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "ee15f102edb37a92",
-    "title_hash": "066d20026421e2e7",
-    "title": "从营销自动化到品牌增长智能",
-    "url": "https://www.ftchinese.com/story/4b26fcc6-03cc-438d-b6fe-d053ed2a81af",
-    "summary": "孙宝红、孟繁怡：AI带来的根本性经济变化在于，当AI工具的能力逐步同质化，跨部门协调便成了智能时代的稀缺资源。",
-    "published_at": "2026-12-02T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "d9536f9328d8cffd",
-    "title_hash": "6aba0145e3ec30d6",
-    "title": "学渣班里考前十，有什么用？",
-    "url": "https://www.ftchinese.com/story/bec7cb88-6fe2-48c5-ba2d-03cb778e0320",
-    "summary": "伍治坚：买基金时问三件事：它跑赢了谁？回报是否已经扣除各种费用？对比是否公平？同行排名靠前，只有在它长期跑赢合适的指数、风险你也扛得住时，才算加分项。",
-    "published_at": "2026-12-02T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "3d53e8506e743a6f",
-    "title_hash": "b6ce2a07eebb86e4",
-    "title": "After a year of tinkering, my factory is finally running smoothly",
-    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-    "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 20 # Comments: 37",
-    "published_at": "2026-12-03T05:52:43+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e7398d2446d88f07",
-    "title_hash": "dc81f25fa55e0877",
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 184 # Comments: 22",
-    "published_at": "2026-12-03T05:26:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "906ce61358865197",
-    "title_hash": "b5ea80df569d7d96",
-    "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-    "url": "https://therightsmonster.org/",
-    "summary": "Article URL: https://therightsmonster.org/ Comments URL: https://news.ycombinator.com/item?id=50736019 Points: 22 # Comments: 17",
-    "published_at": "2026-12-03T04:55:39+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "4986ef2835c98a73",
-    "title_hash": "afa2639cbe3a619e",
-    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-    "url": "https://guitarist.tools",
-    "summary": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 30 # Comments: 13",
-    "published_at": "2026-12-03T04:40:38+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "50a5542ef767580d",
-    "title_hash": "b61eff4f424f152e",
-    "title": "The Uberization of Software",
-    "url": "https://lsrx.net/blog/the-uberization-of-software",
-    "summary": "Article URL: https://lsrx.net/blog/the-uberization-of-software Comments URL: https://news.ycombinator.com/item?id=50735630 Points: 17 # Comments: 1",
-    "published_at": "2026-12-03T04:32:14+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "09371aa900006e47",
-    "title_hash": "b892373f734ccc4c",
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 328 # Comments: 163",
-    "published_at": "2026-12-03T04:28:54+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ab39b552f5e91d19",
-    "title_hash": "d355ce8c432a8178",
-    "title": "OpenSSH Post-Quantum Cryptography",
-    "url": "https://www.openssh.org/pq.html",
-    "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 105 # Comments: 9",
-    "published_at": "2026-12-03T03:42:32+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e03f220265126b44",
-    "title_hash": "64d8791650b64c9e",
-    "title": "What to Make of the NSA Advisory",
-    "url": "https://words.filippo.io/nsa-advisory/",
-    "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 356 # Comments: 114",
-    "published_at": "2026-12-03T03:24:41+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "5cfa55849faedeb4",
-    "title_hash": "4eb871e16a468596",
-    "title": "Truss: A programming language optimized for agent-written software",
-    "url": "https://github.com/finiteloop/truss",
-    "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 78 # Comments: 54",
-    "published_at": "2026-12-03T02:51:35+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "eaf0a1714356f005",
-    "title_hash": "4268c83f0cc833df",
-    "title": "NPM crossed 1T monthly downloads in September",
-    "url": "https://jonchurch.com/npm-global-trend/",
-    "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 44 # Comments: 23",
-    "published_at": "2026-12-03T02:45:29+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "93f65eabaa26158f",
-    "title_hash": "6eb2397e9cf27410",
-    "title": "Zig gets improved float parser/formatter",
-    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-    "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 128 # Comments: 29",
-    "published_at": "2026-12-03T02:42:21+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "25cf5d63fa25d1d6",
-    "title_hash": "88fdeda338711f0c",
-    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-    "url": "https://8e9f.github.io/amber_eye/",
-    "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 134 # Comments: 73",
-    "published_at": "2026-12-03T02:38:35+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "3dcb6ae8df635177",
-    "title_hash": "dfeb869c847ccdbb",
-    "title": "AI adoption is an org design problem",
-    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 88 # Comments: 46",
-    "published_at": "2026-12-03T02:22:32+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "931bd5b229cb4e85",
-    "title_hash": "fb0826d2a6ca77ce",
-    "title": "Laravel Go",
-    "url": "https://github.com/laravel/go",
-    "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 104 # Comments: 96",
-    "published_at": "2026-12-03T02:16:11+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "349299ea5d6ba130",
-    "title_hash": "8d50e550826ad8e9",
-    "title": "Meta Announces IRL App",
-    "url": "https://irl.meta.com/",
-    "summary": "Article URL: https://irl.meta.com/ Comments URL: https://news.ycombinator.com/item?id=50732953 Points: 57 # Comments: 46",
-    "published_at": "2026-12-03T02:07:08+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "8ff195f91ea55351",
-    "title_hash": "329a8daf8f14388f",
-    "title": "The end of freelance web development",
-    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-    "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 250 # Comments: 227",
-    "published_at": "2026-12-03T02:00:41+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7e79d897099d6708",
-    "title_hash": "5f356ff83ac18dd1",
-    "title": "Subminute CI",
-    "url": "https://engineering.moab.com/posts/subminute-ci/",
-    "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 118 # Comments: 45",
-    "published_at": "2026-12-03T01:54:06+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "4317164a850b924a",
-    "title_hash": "f066e08a921109ae",
-    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-    "summary": "Article URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396 Comments URL: https://news.ycombinator.com/item?id=50731512 Points: 106 # Comments: 120",
-    "published_at": "2026-12-03T00:35:22+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "3ffa5c39e01e3431",
-    "title_hash": "734fdf94d6257d4f",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ Comments URL: https://news.ycombinator.com/item?id=50731215 Points: 87 # Comments: 19",
-    "published_at": "2026-12-03T00:20:23+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7a6ada97debcfda0",
-    "title_hash": "ba34546130f9984c",
-    "title": "NSA advises immediate transition to post-quantum cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 1392 # Comments: 792",
-    "published_at": "2026-12-02T23:52:27+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "92c8a776335a37be",
-    "title_hash": "b2f8d25d45af6391",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "published_at": "2026-12-03T04:46:53+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "d2fdc11d0eb5e025",
-    "title_hash": "5db8bf6d3a15e15b",
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "published_at": "2026-12-03T03:29:16+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "11c889721f6161ad",
-    "title_hash": "08c280b55a93c7ed",
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "published_at": "2026-12-03T01:02:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "f171c9b3b361ab4d",
-    "title_hash": "0400b6606fad9019",
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-    "published_at": "2026-12-03T00:55:23+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "cc755601990bba4c",
-    "title_hash": "fbc2729f2c9bbbba",
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-    "published_at": "2026-12-03T00:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "b2e297b851d6969d",
-    "title_hash": "d39dc402d1b226f5",
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "published_at": "2026-12-02T22:35:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "48e73841b742e248",
-    "title_hash": "73cbabe8f7e4277a",
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-    "published_at": "2026-12-02T22:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "eb890834b9db8071",
-    "title_hash": "aa668e14b17ff16f",
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "published_at": "2026-12-02T21:01:50+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "50927a770eb83096",
-    "title_hash": "cb33c56cc435753c",
-    "title": "Motional goes driverless in Las Vegas",
-    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "published_at": "2026-12-02T21:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "155d82526fe9c0d3",
-    "title_hash": "c00d52b37a6e3a96",
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-    "published_at": "2026-12-02T21:00:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "019b4423fc9b0bdf",
-    "title_hash": "7eaa9c1f8dde21ac",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "published_at": "2026-12-02T07:45:58+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "0f0a03a9cc046df3",
-    "title_hash": "82fd4d8169b47fa8",
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "published_at": "2026-12-02T07:25:16+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "a6ccc727bec6311a",
-    "title_hash": "450e7fa94ac103fc",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "published_at": "2026-12-02T05:31:12+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "8608788bddf028dd",
-    "title_hash": "02aa825cd9b51ed0",
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "published_at": "2026-12-02T05:21:29+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "0ca25331429cb073",
-    "title_hash": "5de7b20db778e056",
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "published_at": "2026-12-02T04:50:04+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "df997dde80897a41",
-    "title_hash": "3008a61580d0d581",
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "published_at": "2026-12-02T04:16:23+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "dadeae11be2c4e13",
-    "title_hash": "97125cf8d28fe4a9",
-    "title": "Meta’s Muse Charm is officially on sale",
-    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "published_at": "2026-12-02T04:11:18+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "0c3d488698036a3d",
-    "title_hash": "0333647ffb4479c0",
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "published_at": "2026-12-02T02:59:25+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "6065a881a06355cd",
-    "title_hash": "16fbdd46d96aa32e",
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "published_at": "2026-12-02T01:45:00+08:00",
-    "created_at": "2026-12-02 22:54:20"
-  },
-  {
-    "source": "量子位",
     "url_hash": "c0418426390de7ac",
     "title_hash": "6112a893636e640c",
     "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
@@ -2578,5 +2088,565 @@
     "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
     "published_at": "2026-12-07T21:00:00+08:00",
     "created_at": "2026-12-08 11:58:16"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "b705f0aaf1cff8c3",
+    "title_hash": "32a3a002e5d2e8f3",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "published_at": "2026-12-09T18:24:25+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "92e09bdd94e8cc6b",
+    "title_hash": "47c56c4c1cd19402",
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "url": "https://www.qbitai.com/2026/12/516185.html",
+    "summary": "构建智能的前沿，以及用智能去构建的前沿",
+    "published_at": "2026-12-09T18:02:40+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "4b6d78ced8e3e796",
+    "title_hash": "34dbfd9f44f7a143",
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "url": "https://www.qbitai.com/2026/12/516163.html",
+    "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+    "published_at": "2026-12-09T17:56:30+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "e69e5c70b83d8d2a",
+    "title_hash": "59feb325f005b8fb",
+    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "url": "https://www.qbitai.com/2026/12/516148.html",
+    "summary": "全球大模型代码能力强弱分化明显",
+    "published_at": "2026-12-09T17:03:07+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "3cb14e4ce29903c5",
+    "title_hash": "332258185c9c6c6c",
+    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "url": "https://www.qbitai.com/2026/12/516144.html",
+    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "published_at": "2026-12-09T16:49:09+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "6eccba4407ee311e",
+    "title_hash": "e29d6ab73f4d4aaf",
+    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "url": "https://www.qbitai.com/2026/12/516116.html",
+    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "published_at": "2026-12-09T16:26:20+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "601229284d7bff2e",
+    "title_hash": "b9411671fbd9d962",
+    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "url": "https://www.qbitai.com/2026/12/516096.html",
+    "summary": "MEET2027智能未来大会",
+    "published_at": "2026-12-09T14:37:56+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "b509d76c6a48e3b6",
+    "title_hash": "55b7810ce9d7c776",
+    "title": "千问创作上线HappyWan，首次生成限时免费",
+    "url": "https://www.qbitai.com/2026/12/516091.html",
+    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+    "published_at": "2026-12-09T10:36:50+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "9015ad1e7b24fd01",
+    "title_hash": "964e8a8265f5226f",
+    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "url": "https://www.qbitai.com/2026/12/516051.html",
+    "summary": "把中国智算实战经验带向全球",
+    "published_at": "2026-12-08T23:42:49+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "1342b83bc085b4ee",
+    "title_hash": "b6627247bcae8c0c",
+    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+    "url": "https://www.qbitai.com/2026/12/516032.html",
+    "summary": "站到人与AI第一次交换意图的入口",
+    "published_at": "2026-12-08T23:31:18+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "5ecf206c86b9fba0",
+    "title_hash": "225ba2e09d6e6bd2",
+    "title": "地缘政治日趋严峻 招商局海外布局接连受挫",
+    "url": "https://www.ftchinese.com/story/39cd2e18-9294-4e72-bf75-a32b396c7e5e",
+    "summary": "招商局港口原拟收购巴西原油码头运营商Vast七成股权，双方一再延期、降价后仍未能交割，最终以失败告吹。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "6e9b696efefed219",
+    "title_hash": "6b5d9fb622f8569c",
+    "title": "机关与企业养老金差距为何扩大？",
+    "url": "https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559",
+    "summary": "常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "31fd7924e6ff1398",
+    "title_hash": "7f26335f5a3bf463",
+    "title": "选后谈蓝白分合、胜败：新竹县与台北市",
+    "url": "https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90",
+    "summary": "林原：国民党此次在经受“洋流”冲击后仍能保住北台湾的台北、新北与基隆，自有其策略成功之处。而其策略最不成功之处，则发生在新竹县。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "b13434f704550a44",
+    "title_hash": "28d86a5882936a94",
+    "title": "中企出海美国2026：进入冰封，扎根分化",
+    "url": "https://www.ftchinese.com/story/f82a9b83-f3f5-4128-9fc4-fe37f919c623",
+    "summary": "2027年真正待解的问题不是流量能否反弹，而是一家不被允许控股的企业，在美国可以本地化到什么程度",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "f158af7031689507",
+    "title_hash": "f7051e5c76ae88bb",
+    "title": "黄仁勋之后，轮到马斯克",
+    "url": "https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d",
+    "summary": "陆媛：马斯克已经证明了自己拥有集中权力、创造商业奇迹的能力。现在，他需要证明自己也拥有主动约束权力的智慧。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "047faa12494f105a",
+    "title_hash": "de5075c2a684f040",
+    "title": "零元面馆争议：慈善、市场与公共治理的边界",
+    "url": "https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd",
+    "summary": "周健：当一项公益活动可能影响周边商户的商业利益时，公共部门应当如何介入？慈善服务的对象又应当由谁来界定？",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "c7c0307fadd57e3a",
+    "title_hash": "f48f4eb2eea727f4",
+    "title": "2027年中央经济工作会议和政策展望",
+    "url": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
+    "summary": "沈建光：展望2027年，需要特别关注的是外部形势更加严峻，出口能否持续增长的风险不容忽视，这也要求政策支持内需的措施更加迫切。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "a14c53503886e1e8",
+    "title_hash": "f2f64d40a62d889e",
+    "title": "从Minimax说起：不存在的AGI梦想",
+    "url": "https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348",
+    "summary": "陈白：行业对于人工智能的技术讨论已经极为丰富，但人工智能究竟应该实现什么，还是一个非常模糊的命题。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "10e8d3512c970a79",
+    "title_hash": "d2fb403cfd664a97",
+    "title": "扩大内需，首先要创造收入",
+    "url": "https://www.ftchinese.com/story/0c7782dd-8a6e-4e07-81f3-3b657036b013",
+    "summary": "刘海影：此次政治局会议提高了就业优先的政策地位，是值得欢迎的变化。但要从根本上解决内需不足问题，仍需要更深刻的经济政策转向。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "61e0facb47f08b57",
+    "title_hash": "3b49a6c4d479a6b8",
+    "title": "重新审视2%的通胀目标",
+    "url": "https://www.ftchinese.com/story/87557384-2bf4-4cea-bdcc-a7003cbbae4e",
+    "summary": "孙丰伟：货币政策的智慧，不仅在于知道应当将通胀降至何处，更在于知道应当以怎样的速度、付出怎样的代价抵达那里。",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "6568c5106e69491b",
+    "title_hash": "f65717b75a361c16",
+    "title": "We Are All Playable Characters",
+    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+    "summary": "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 27 # Comments: 23",
+    "published_at": "2026-12-09T16:25:08+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "11733bba3803af12",
+    "title_hash": "fc16704893f18e4e",
+    "title": "The Intel 8087 chip: logarithm algorithms",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 88 # Comments: 20",
+    "published_at": "2026-12-09T14:28:47+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "faa08e50f8a386e2",
+    "title_hash": "375654737864a0f4",
+    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 210 # Comments: 92",
+    "published_at": "2026-12-09T13:08:06+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e6a936e0a1088186",
+    "title_hash": "6126c7a687bc30de",
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "url": "https://daemonless.io/",
+    "summary": "Article URL: https://daemonless.io/ Comments URL: https://news.ycombinator.com/item?id=50818260 Points: 72 # Comments: 5",
+    "published_at": "2026-12-09T12:05:02+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "38e34383ead43184",
+    "title_hash": "fd9c295858b8d7fd",
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "summary": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 99 # Comments: 10",
+    "published_at": "2026-12-09T11:59:54+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b8c78fa40310b20a",
+    "title_hash": "81855d5cdd53b224",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 451 # Comments: 127",
+    "published_at": "2026-12-09T11:30:24+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b7dfc2088c8bfefa",
+    "title_hash": "8e89ec53260c8554",
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 213 # Comments: 65",
+    "published_at": "2026-12-09T04:39:37+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "9164585096f0949d",
+    "title_hash": "fe5a3c0f25b79209",
+    "title": "On Czech Cubist architecture",
+    "url": "https://newcriterion.com/article/czech-please/",
+    "summary": "Article URL: https://newcriterion.com/article/czech-please/ Comments URL: https://news.ycombinator.com/item?id=50813949 Points: 20 # Comments: 3",
+    "published_at": "2026-12-09T04:18:14+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c065b1239f22ca6f",
+    "title_hash": "5f9e00d2806ad7a6",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 391 # Comments: 158",
+    "published_at": "2026-12-09T03:57:30+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "8be501fd8bca355b",
+    "title_hash": "06bf3f5ca26693d5",
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 438 # Comments: 104",
+    "published_at": "2026-12-09T03:19:10+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "939a906a9d0526a9",
+    "title_hash": "ef24b981e32c5755",
+    "title": "I am curious about the anti-AI motivations",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 231 # Comments: 503",
+    "published_at": "2026-12-09T02:25:27+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "bca5bf63b0e2abb5",
+    "title_hash": "8ec973e981887d69",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 196 # Comments: 192",
+    "published_at": "2026-12-09T01:19:39+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "27ce1697ffd873f2",
+    "title_hash": "da36e991d19e1bcd",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 1135 # Comments: 523",
+    "published_at": "2026-12-09T01:03:55+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c4edf539eef4135c",
+    "title_hash": "99c3163c98c862e0",
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 509 # Comments: 169",
+    "published_at": "2026-12-09T01:00:16+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "076e31594d4c44b1",
+    "title_hash": "6e7509fc5af6c88b",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 288 # Comments: 103",
+    "published_at": "2026-12-09T00:36:12+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "958e1d9dac31fe25",
+    "title_hash": "7d5d60cf1dbc1d7d",
+    "title": "Plasma physics progress towards fusion energy",
+    "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+    "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 167 # Comments: 133",
+    "published_at": "2026-12-09T00:04:57+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "ec6fc739f664a3d2",
+    "title_hash": "e8443e8f77f628c8",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 926 # Comments: 599",
+    "published_at": "2026-12-08T22:48:53+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "dd3328d3d7bf3dee",
+    "title_hash": "660f9c82cc22ecf3",
+    "title": "Ask HN: I'm burned out",
+    "url": "https://news.ycombinator.com/item?id=50808749",
+    "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up. I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad. How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying? Comments URL: https://news.ycombinator.com/item?id=50808749 Points: 961 # Comments: 525",
+    "published_at": "2026-12-08T22:25:02+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "46a1a1054e10277d",
+    "title_hash": "f923d3cf510334f7",
+    "title": "Local LLM development is here?",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 408 # Comments: 359",
+    "published_at": "2026-12-08T19:43:29+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b43a78d86dc23f99",
+    "title_hash": "ded698b436790939",
+    "title": "The New Autodidacts",
+    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 191 # Comments: 73",
+    "published_at": "2026-12-08T13:33:10+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "3f211fa93f58155b",
+    "title_hash": "7fadba38a5b793df",
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
+    "published_at": "2026-12-09T20:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "b7aa5b4a163e9dae",
+    "title_hash": "f5c24cf66c2ba82d",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "published_at": "2026-12-09T07:54:44+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "eefcbb09ee96e493",
+    "title_hash": "3f92ce114f8098c1",
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "published_at": "2026-12-09T07:06:51+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "0f00f103776920d1",
+    "title_hash": "176bf81396459405",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "published_at": "2026-12-09T04:32:13+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "490535f77451f3f6",
+    "title_hash": "dc3cc9c30b8bdec0",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "published_at": "2026-12-09T04:08:46+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "7538cc8cd7e3f0a0",
+    "title_hash": "5ba623701e0d79fe",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "published_at": "2026-12-09T03:45:07+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "5a794977e42c6052",
+    "title_hash": "25f002f831437bc0",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "published_at": "2026-12-09T02:04:02+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "c2895cba1ae6cbbb",
+    "title_hash": "53d17bb0a2bf3120",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "published_at": "2026-12-09T02:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "c4b8f21d7862f15d",
+    "title_hash": "7f5764a7bd8d2efd",
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "published_at": "2026-12-09T01:00:38+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "8fefdde18e271abd",
+    "title_hash": "20b6ae96f3dc6190",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "published_at": "2026-12-09T01:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "ce34a5ed73c71f66",
+    "title_hash": "b6980b4a9483944b",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "7142d3f0558832da",
+    "title_hash": "b2e6f52e5b0db7a0",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "published_at": "2026-12-09T00:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "67b290abbf9bd3da",
+    "title_hash": "69a794975ffa35a4",
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+    "published_at": "2026-12-08T23:47:40+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "8a866b97ebd47b05",
+    "title_hash": "a18055538d133ee5",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+    "published_at": "2026-12-08T23:41:08+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "846bd283e62fe1d9",
+    "title_hash": "3d16a5844728d24e",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "published_at": "2026-12-08T23:01:22+08:00",
+    "created_at": "2026-12-09 13:01:20"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "50454235b460d28e",
+    "title_hash": "aa7e894e13a2b7ee",
+    "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "published_at": "2026-12-08T22:00:00+08:00",
+    "created_at": "2026-12-09 13:01:20"
   }
 ]
