@@ -1,495 +1,5 @@
 [
   {
-    "source": "量子位",
-    "url_hash": "414b313db61f578a",
-    "title_hash": "e8d9ad3a4ac4832f",
-    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "url": "https://www.qbitai.com/2026/12/516661.html",
-    "summary": "两款语音模型，一并放送",
-    "published_at": "2026-12-11T22:12:47+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "81c896ac2607d2ed",
-    "title_hash": "a01e99c06f7d10bc",
-    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-    "url": "https://www.qbitai.com/2026/12/516571.html",
-    "summary": "SenseNova Realita",
-    "published_at": "2026-12-11T21:53:48+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "19bf654a4d1d0367",
-    "title_hash": "2ba197e5e925891a",
-    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-    "url": "https://www.qbitai.com/2026/12/516558.html",
-    "summary": "“部分前沿研究能力超出预期”",
-    "published_at": "2026-12-11T18:59:39+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "0df5e837f4b11f8e",
-    "title_hash": "37ceaa55c340d327",
-    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-    "url": "https://www.qbitai.com/2026/12/516554.html",
-    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-    "published_at": "2026-12-11T16:36:54+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "aea5c43edad2b03c",
-    "title_hash": "7762ba40b74a15e4",
-    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-    "url": "https://www.qbitai.com/2026/12/516549.html",
-    "summary": "攻坚整机推理、端云协同与内生安全三道关",
-    "published_at": "2026-12-11T16:31:46+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "d240c990a199159b",
-    "title_hash": "20191ecd694287ec",
-    "title": "刚刚，OpenAI被曝解散了数学团队",
-    "url": "https://www.qbitai.com/2026/12/516523.html",
-    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-    "published_at": "2026-12-11T13:29:48+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "67f42c734a7c3a0b",
-    "title_hash": "3a380f5d0275344e",
-    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-    "url": "https://www.qbitai.com/2026/12/516515.html",
-    "summary": "接入1.5万插件",
-    "published_at": "2026-12-11T10:50:22+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "9844160b93c81535",
-    "title_hash": "e22a35d4f57ce955",
-    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-    "url": "https://www.qbitai.com/2026/12/516501.html",
-    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-    "published_at": "2026-12-11T10:35:21+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "f8c9b23d8cefc87d",
-    "title_hash": "a12602c019dd1c82",
-    "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-    "url": "https://www.qbitai.com/2026/12/516470.html",
-    "summary": "全系标配3颗激光雷达+英伟达Thor",
-    "published_at": "2026-12-11T09:44:17+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "5dbeb48785ea1a6d",
-    "title_hash": "79dda5ad0e070f89",
-    "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/516452.html",
-    "summary": "通用智能正在从屏幕走向物理世界",
-    "published_at": "2026-12-11T09:35:42+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "42e6fb80eb122dc5",
-    "title_hash": "e4335c3b5bae8350",
-    "title": "存储股风浪正急，晶存科技逆风招股",
-    "url": "https://www.ftchinese.com/story/bafb5ffc-933e-4ad5-9a05-4d612fc7d06b",
-    "summary": "多家同业股票近期遭大举抛售，嵌入式存储产品制造商晶存科技下周挂牌时，股价或面临压力。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "544069c7b343c8f6",
-    "title_hash": "312cfcba2ca7e153",
-    "title": "从纽约到伦敦：梁杰财遇害事件与第一代华人的公民参与",
-    "url": "https://www.ftchinese.com/story/6ebad436-7f32-4287-96bb-24fe475db173",
-    "summary": "何越：纽约让我们看到了第一代华人经过多年公民实践所积累的社会组织能力，而即将在英国举行的声援活动，则可能让我们观察到部分大陆留学生与第一代华人如何迈出公民参与的第一步。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "7a7478a519f2411e",
-    "title_hash": "e3f75d8570734b95",
-    "title": "从黄仁勋到梁杰财：美中博弈下华人的额外身份成本",
-    "url": "https://www.ftchinese.com/story/8050d0c9-51bb-4d60-b4ec-a2765af9ec13",
-    "summary": "邓聿文：一个华裔富豪的私生活成了美国的国家安全议题，一个普通中国移民的死亡却可能最终只是一条社会新闻，这一热一冷，放在目前美中关系的背景下，反映出华裔在美国社会可能面临的双重困境。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "2c0b7e93e94cf2df",
-    "title_hash": "bee320e5d4c8e968",
-    "title": "《悲惨世界》：当欧洲人试图理解沙威",
-    "url": "https://www.ftchinese.com/story/844403a4-825f-44b7-a624-9913683085e2",
-    "summary": "影片中冉·阿让对沙威说：“一味追求秩序，就只会制造混乱”，此话显然另有指涉，然而对于许多欧洲人而言，秩序与混乱的讨论恐怕比这更复杂：如今欧洲的问题，是沙威太多，还是沙威太少了？",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "2d3fbb3e83b502b5",
-    "title_hash": "d0c7e07db4e0cfc3",
-    "title": "风味因何而流传？",
-    "url": "https://www.ftchinese.com/story/f9b7889f-d1e1-4ed5-9051-28a6fd3b50fb",
-    "summary": "各地的饮食文化，归根结底都沉淀在细碎的一日三餐里。它也是一种朴素的生活信念，只要有人在意、有人惦念，就会一直传承。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "468807768258c550",
-    "title_hash": "7f24ccf51799a9e0",
-    "title": "指挥家叶咏诗：让音乐走入更多人生",
-    "url": "https://www.ftchinese.com/story/ddd0b310-6ebc-4afa-b25c-e54be7202236",
-    "summary": "从年轻时在欧洲比赛崭露头角，到返回香港与本地乐团一起成长，几十年来，叶咏诗一直在探寻她自己的音乐道路。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "1d857b6a8c26fe88",
-    "title_hash": "923fabbd431a19a2",
-    "title": "张颂仁：中国当代艺术应该向历史取经",
-    "url": "https://www.ftchinese.com/story/3df8581b-1aa2-44eb-bdf9-df5b650a2e86",
-    "summary": "他是中国当代艺术早期最重要的推手之一。他说，西方走出了对中国的好奇。中国艺术想找到主导地位，应该向历史取经。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "dae7f6a6924c4a73",
-    "title_hash": "afd0c5b270b56fae",
-    "title": "《一切如你所见》：当你可以看见一切，却为何远离了真相？",
-    "url": "https://www.ftchinese.com/story/7a50383f-aa35-4949-8ce7-ceb208213ff4",
-    "summary": "这部意在深入探察硅谷著名欺诈案件的纪录片，试图逼近真相、看穿真相，最终却让每一位观看者对“真相”产生了犹疑和困惑。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "69433857647d6686",
-    "title_hash": "49b89dd5b40b3d11",
-    "title": "慢热的品牌播客能为中国企业带来什么？",
-    "url": "https://www.ftchinese.com/story/af729c88-1a01-447a-81ff-b004f9ada543",
-    "summary": "黄磊：播客考验的不是企业追逐流行的速度，而是流量红利退去后，品牌是否具备持续、清晰地表达自身价值的能力。",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "29b2d71d44b83ec1",
-    "title_hash": "b378ea4e4bb4ca45",
-    "title": "Ask HN: Technical Books for Learning AI?",
-    "url": "https://news.ycombinator.com/item?id=50854831",
-    "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 25 # Comments: 24",
-    "published_at": "2026-12-11T23:57:15+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "08fc6f7ed9b8b609",
-    "title_hash": "08da54ed8e54bc69",
-    "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
-    "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-    "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 7 # Comments: 1",
-    "published_at": "2026-12-11T23:56:55+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "99cd28fa8d955d7c",
-    "title_hash": "ad8cc6746eeeddb0",
-    "title": "Stop the STOP CSAM Act",
-    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-    "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 228 # Comments: 38",
-    "published_at": "2026-12-11T23:49:40+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "093ab3803c2eee35",
-    "title_hash": "6fe0661c82d10d34",
-    "title": "Radius",
-    "url": "https://earendil.com/posts/radius/",
-    "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 120 # Comments: 75",
-    "published_at": "2026-12-11T22:57:28+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "a5774a046638a59c",
-    "title_hash": "2ecd1abbe9d102f8",
-    "title": "HashiCorp hasn't updated about the breach since 44 hours",
-    "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-    "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 132 # Comments: 43",
-    "published_at": "2026-12-11T21:44:03+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c81598cfb837194a",
-    "title_hash": "53fd592165fd5fec",
-    "title": "A Statement from Cryptography Researchers",
-    "url": "https://cryptography-letter.ai",
-    "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 58 # Comments: 6",
-    "published_at": "2026-12-11T21:13:34+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "0e6525780b25591f",
-    "title_hash": "74a4c23f54ad35d9",
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1280 # Comments: 572",
-    "published_at": "2026-12-11T20:28:05+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "0f096e9a0f2ca6b6",
-    "title_hash": "74a4c9d2745ddfa0",
-    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-    "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 331 # Comments: 133",
-    "published_at": "2026-12-11T20:16:48+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "5115bc51451d3a5b",
-    "title_hash": "33817cf663942811",
-    "title": "Don McLean has died",
-    "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-    "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 209 # Comments: 106",
-    "published_at": "2026-12-11T17:42:28+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "aadd54951392e42a",
-    "title_hash": "0bb5b140fffe73e0",
-    "title": "OpenFace – a permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 364 # Comments: 86",
-    "published_at": "2026-12-11T16:57:01+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b0c79f1dab57ca92",
-    "title_hash": "47ebd9976e52527a",
-    "title": "Compromising Global Passport, Visa and Immigration Systems",
-    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-    "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 305 # Comments: 110",
-    "published_at": "2026-12-11T16:17:03+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ecd1b873a8d97f04",
-    "title_hash": "7441ece5b7014da3",
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 866 # Comments: 151",
-    "published_at": "2026-12-11T13:00:21+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "4eeefaf6e7b5dc99",
-    "title_hash": "75028a8f307edd96",
-    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-    "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 422 # Comments: 238",
-    "published_at": "2026-12-11T09:58:35+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b63372badf6926ec",
-    "title_hash": "f72db48e2adb30ae",
-    "title": "Pretraining data can play a large role in misalignment",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 226 # Comments: 168",
-    "published_at": "2026-12-11T09:42:06+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "09f11fd5dfe9b899",
-    "title_hash": "dfb258810bed5483",
-    "title": "Bring back netbooks please",
-    "url": "https://jetgirl.art/bring-back-netbooks-please/",
-    "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 540 # Comments: 503",
-    "published_at": "2026-12-11T04:48:43+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "657c09a744f4c458",
-    "title_hash": "eeefbbf2fb97f4be",
-    "title": "GitLab pushes a prompt injection to every instance",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 729 # Comments: 389",
-    "published_at": "2026-12-11T04:13:06+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "0bc835283dd7bf6f",
-    "title_hash": "f9bd873cdd384213",
-    "title": "Attention really is all you need",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 739 # Comments: 245",
-    "published_at": "2026-12-11T04:01:47+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c7f79b9db6b992f7",
-    "title_hash": "9a7bba51de76a269",
-    "title": "Behind the Curtain: Unsafe AI Houses",
-    "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-    "summary": "Article URL: https://www.axios.com/2026/12/10/ai-nsa-safety-offices Comments URL: https://news.ycombinator.com/item?id=50842713 Points: 26 # Comments: 21",
-    "published_at": "2026-12-11T03:12:12+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b5d4e8f8fad73591",
-    "title_hash": "243c60160c8a5ba6",
-    "title": "Evangelion UI",
-    "url": "https://www.ff.bio/ui/evangelion",
-    "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 961 # Comments: 168",
-    "published_at": "2026-12-11T02:28:53+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "5afc16f63ef87a98",
-    "title_hash": "d51abeef6a56200c",
-    "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-    "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-    "summary": "Article URL: https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp Comments URL: https://news.ycombinator.com/item?id=50841857 Points: 20 # Comments: 5",
-    "published_at": "2026-12-11T02:15:05+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "b827c50a7456b365",
-    "title_hash": "ddc8f8dac8333261",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
-    "published_at": "2026-12-12T00:10:27+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "3ba506ed22e3b9ba",
-    "title_hash": "73d4e65d771ef50d",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "published_at": "2026-12-12T00:05:06+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "e35f5455754c4721",
-    "title_hash": "6e9f0f9fd2af04cb",
-    "title": "Jensen Huang had another bad day in Congress",
-    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-    "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "published_at": "2026-12-11T23:59:27+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "614cdcfa2c6d4773",
-    "title_hash": "2437f327f2c71b5a",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "published_at": "2026-12-11T15:41:20+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "011107cbb7b9664c",
-    "title_hash": "2dca63fdfbe2da5c",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "published_at": "2026-12-11T08:55:42+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "f556b4ec62ae5c11",
-    "title_hash": "d6147177abc56827",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "published_at": "2026-12-11T05:20:03+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "017c58d8b6d8bb81",
-    "title_hash": "4bfeca9c7107b40b",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-    "published_at": "2026-12-11T05:14:59+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "11ef95ff670bb277",
-    "title_hash": "93e7ed72a41edf8a",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-    "published_at": "2026-12-11T02:49:39+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "19da22fe1ca90469",
-    "title_hash": "76a77c4a302be2ac",
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-    "published_at": "2026-12-11T00:39:55+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "6ab5a7d659abe0f6",
-    "title_hash": "649d172e6c74d212",
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-    "published_at": "2026-12-11T00:00:00+08:00",
-    "created_at": "2026-12-11 16:40:12"
-  },
-  {
     "source": "Hacker News",
     "url_hash": "fd34f8bfe9f27847",
     "title_hash": "71f7188a5c0d79e2",
@@ -2658,5 +2168,545 @@
     "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
     "published_at": "2026-12-16T22:00:00+08:00",
     "created_at": "2026-12-17 07:27:34"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "d86e6e3d4c1816fb",
+    "title_hash": "3f7f11a641521f4d",
+    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+    "url": "https://www.qbitai.com/2026/12/517852.html",
+    "summary": "还能兼容92号汽油",
+    "published_at": "2026-12-18T08:55:23+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "ebb129f770739e0c",
+    "title_hash": "0659391c6fedec90",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "url": "https://www.qbitai.com/2026/12/517829.html",
+    "summary": "跨本体跨任务零样本泛化",
+    "published_at": "2026-12-17T19:50:19+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "4afc952489ae08ce",
+    "title_hash": "d237d90831c70a0c",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "published_at": "2026-12-17T19:48:44+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "9ad839d5f9dba25b",
+    "title_hash": "fad76a1b4bee2c9b",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "url": "https://www.qbitai.com/2026/12/517805.html",
+    "summary": "国产算力生态迎来新变量",
+    "published_at": "2026-12-17T18:54:26+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "5f24f6e7a3deed61",
+    "title_hash": "2c4b9b5b40646654",
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "url": "https://www.qbitai.com/2026/12/517786.html",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "published_at": "2026-12-17T18:00:11+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "fba9e285dd4a58be",
+    "title_hash": "939356fd4e73becb",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "url": "https://www.qbitai.com/2026/12/517780.html",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "published_at": "2026-12-17T17:49:46+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "5a15cc44fd843126",
+    "title_hash": "b450ebe0a3176a25",
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "url": "https://www.qbitai.com/2026/12/517765.html",
+    "summary": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "published_at": "2026-12-17T17:34:39+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "12cae74910fee015",
+    "title_hash": "a92c8fbfa4f7adb1",
+    "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+    "url": "https://www.qbitai.com/2026/12/517698.html",
+    "summary": "亚马逊云科技提出「纵深信任」",
+    "published_at": "2026-12-17T15:50:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "a63494d4114bb39c",
+    "title_hash": "ded532d044948dde",
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "url": "https://www.qbitai.com/2026/12/517693.html",
+    "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+    "published_at": "2026-12-17T14:04:03+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "c0869021a44a27f2",
+    "title_hash": "afeba6d5b36e89af",
+    "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+    "url": "https://www.qbitai.com/2026/12/517687.html",
+    "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
+    "published_at": "2026-12-17T13:39:59+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "436048d490d8698e",
+    "title_hash": "691004914d65f752",
+    "title": "对话刘建华：窑火烧灼，泥土生长",
+    "url": "https://www.ftchinese.com/story/ed85de64-54fc-4dac-b5f3-e64d77906651",
+    "summary": "这位艺术家表示，与泥土和窑火经年累月地打交道，让他的创作不断积蓄着新的可能，在“瑕疵”与“不可测”之中，持续发现丰富的质感。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "2d85c6da4a9c1be5",
+    "title_hash": "16e0d81aea2ed912",
+    "title": "梁杰财遇害，讨回公道为什么这么难？",
+    "url": "https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01",
+    "summary": "董一夫：梁杰财遇害，凸显了亚裔在当下美国种族政治中的两难境地。但此次美国亚裔群体展开的规模空前的动员和踊跃的发声，在追求正义和争取亚裔平等权利的道路上迈出了有历史意义的一步。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "c9b969c69e4355f8",
+    "title_hash": "40dccbf40104d821",
+    "title": "金正恩外交策略：哄中、诱美、亲俄、反韩、敲日",
+    "url": "https://www.ftchinese.com/story/c960393b-ab32-4649-bc0d-1e5f4a0e35e8",
+    "summary": "叶胜舟：金正恩执政以来，将朝中、朝俄、朝古的关系分别定位于历史传统、现实需求、长期价值，用一手硬、一手软对待美国，对特朗普第二个任期实现美朝关系历史性突破冷静对待。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "89074aa62e6406c4",
+    "title_hash": "4f9a576fdcb0fe36",
+    "title": "征伐与撤退：罗马帝国在苏格兰留下了什么？",
+    "url": "https://www.ftchinese.com/story/a68f36d9-7257-477f-8588-63c9054c7144",
+    "summary": "苏格兰国家博物馆的特展试图追问一个尚无定论的问题：罗马帝国的军队曾经一次又一次对苏格兰发起军事推进，却为何没能将其转化为长久统治。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "93a7bde1f9869cb6",
+    "title_hash": "9b8cce02ef625bed",
+    "title": "首届卡塔尔四年展重新打捞季风与水域的记忆",
+    "url": "https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc",
+    "summary": "从霍尔木兹海峡因战火而骤然降临的寂静，到跨越印度洋的季风航线，首届卡塔尔四年展有意识地跳出了欧美中心主义的策展框架，多哈的野心显然不止于收藏欧美艺术大师们的纪念碑。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "8a20255b09d171b0",
+    "title_hash": "bf0b213760de6a21",
+    "title": "刘晓禹：音乐没有固定且完美的诠释方式",
+    "url": "https://www.ftchinese.com/story/8b6cf444-5dc8-4905-9c0d-28539149732c",
+    "summary": "在这位钢琴家的眼中，音乐是一种能与人交谈的艺术，相比于能否达到某种标准或者演奏是否完美，更重要的是它带来了什么样的情感体验。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "36c3138b4d1cd00a",
+    "title_hash": "2b6cc6794c7fce6d",
+    "title": "殡葬业的超额利润从何而来？",
+    "url": "https://www.ftchinese.com/story/b786b194-242f-41ab-8a2e-7c82f47d7330",
+    "summary": "周健：福寿园事件，舆论的注意力大多落在“内斗”和“天价墓”上。但更值得追问的是一个结构性问题：与每个人息息相关的殡葬行业，为什么会变成暴利行业？",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "c65c41e91fbf833e",
+    "title_hash": "1ca4a1ebd4a45571",
+    "title": "从流量到信任：2026年全球传播的三个关键词",
+    "url": "https://www.ftchinese.com/story/c1bc95af-813a-4417-af2d-bcdf7748df25",
+    "summary": "赵莹：人工智能让信息生产和分发变得更容易，企业却越来越难以获得公众信任。",
+    "published_at": "2026-12-18T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "8a54c1b522f5f1b0",
+    "title_hash": "651b5ce6b39e50d5",
+    "title": "每周时事分析：中美在缓和经济竞争中博弈",
+    "url": "https://www.ftchinese.com/story/9cbcb970-d826-43aa-b3ca-dea9bc12efb2",
+    "summary": "曹辛：G20峰会中最重要的中美两国在试图缓和与管理两国间的经济和高科技领域竞争，但目前尚未见到实质性成果，这可能需要进一步博弈。",
+    "published_at": "2026-12-17T00:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "38ecc9cd9f7ba667",
+    "title_hash": "43910e0b6f8664a4",
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 4 # Comments: 0",
+    "published_at": "2026-12-18T13:40:48+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2a26ba02543d4e69",
+    "title_hash": "b563ba5015c0f134",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 28 # Comments: 10",
+    "published_at": "2026-12-18T13:30:04+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "174b9762978ab635",
+    "title_hash": "065f0113f99900eb",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 134 # Comments: 34",
+    "published_at": "2026-12-18T12:55:30+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b17b42fc254362b0",
+    "title_hash": "de75b47126553e97",
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "url": "https://www.gr.inc/releases/relic",
+    "summary": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 18 # Comments: 7",
+    "published_at": "2026-12-18T12:32:10+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "bc3b7049edb44023",
+    "title_hash": "4c710c90e7f4c22c",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "summary": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 51 # Comments: 15",
+    "published_at": "2026-12-18T10:53:49+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "d415438f019b6b66",
+    "title_hash": "8288a3b98f034c99",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "summary": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 34 # Comments: 9",
+    "published_at": "2026-12-18T10:14:33+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "0e7dd37f918d17f5",
+    "title_hash": "653e14e54b5a4f0a",
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 124 # Comments: 89",
+    "published_at": "2026-12-18T08:33:39+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "a022d5edfb27bdc8",
+    "title_hash": "2c44bbcfc747a2f5",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 89 # Comments: 24",
+    "published_at": "2026-12-18T08:32:18+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "f0c7d4c2ebcd6203",
+    "title_hash": "49b05e000ad6d7fc",
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "summary": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 66 # Comments: 17",
+    "published_at": "2026-12-18T06:46:15+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "63f263801f7367ea",
+    "title_hash": "aa47de4ec54c18e1",
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "url": "https://www.workatastartup.com/jobs/131519",
+    "summary": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
+    "published_at": "2026-12-18T05:00:10+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2ea3de41600aa857",
+    "title_hash": "84fbe4156713ffc5",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 335 # Comments: 100",
+    "published_at": "2026-12-18T04:44:55+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "d144393c5f0ecad6",
+    "title_hash": "3dff39cf8c85070d",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 247 # Comments: 38",
+    "published_at": "2026-12-18T04:30:57+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "7f313bc976df277f",
+    "title_hash": "2c045fba9f68c0cb",
+    "title": "Mojo v1.3.0",
+    "url": "https://mojolang.org/releases/v1.3.0/",
+    "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 130 # Comments: 44",
+    "published_at": "2026-12-18T03:02:31+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "d2c5683a0005f254",
+    "title_hash": "2bd7fc7c87892a0a",
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1202 # Comments: 319",
+    "published_at": "2026-12-18T02:33:57+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "293e9cf8213772ef",
+    "title_hash": "ce1d784242bec84e",
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 421 # Comments: 208",
+    "published_at": "2026-12-18T01:43:42+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "eb570c8874224c4b",
+    "title_hash": "afd5e178d99d764e",
+    "title": "Go 1.28 Release Candidate is released",
+    "url": "https://go.dev/doc/go1.28",
+    "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 196 # Comments: 76",
+    "published_at": "2026-12-18T01:08:18+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "699859a80f98f8df",
+    "title_hash": "9a3b08443c321f34",
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 559 # Comments: 328",
+    "published_at": "2026-12-18T01:05:34+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "a510a3146ad2bf78",
+    "title_hash": "167d5bc49cb1d0bd",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 891 # Comments: 517",
+    "published_at": "2026-12-17T23:01:06+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "de8f6d27aee50bd0",
+    "title_hash": "a1c79a8a0853002b",
+    "title": "Bill C-22's passage is a generational mistake",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1420 # Comments: 395",
+    "published_at": "2026-12-17T22:24:52+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2d5691fa8074f856",
+    "title_hash": "a7abb8786dcedeb1",
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail. This account was subscribed to Gemini (google one or whatever they call it). Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc. Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts? Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness Comments URL: https://news.ycombinator.com/item?id=50936177 Points: 682 # Comments: 267",
+    "published_at": "2026-12-17T22:24:41+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "7746de6878ba81a6",
+    "title_hash": "be294b3eeb3b5b10",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "published_at": "2026-12-18T09:32:25+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "19a6b5fb8cba925f",
+    "title_hash": "8e04f80c549ff917",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "published_at": "2026-12-18T09:02:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "35b54e5f8243a43e",
+    "title_hash": "118ce055b0d6128b",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "published_at": "2026-12-18T06:16:36+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "6336f4b7be6d8b1f",
+    "title_hash": "14a389923cb8b132",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "published_at": "2026-12-18T04:58:38+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "4a70df600f04035a",
+    "title_hash": "d67cc1ce5dcbc1af",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "published_at": "2026-12-18T04:52:29+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "a4b671a4dff51c5c",
+    "title_hash": "62f9bd3c8ecf1ba7",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "published_at": "2026-12-18T03:55:41+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "63d8af9cb5af2e27",
+    "title_hash": "2e38b986b8a76bab",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+    "published_at": "2026-12-18T03:30:32+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "a7698175fa0aa778",
+    "title_hash": "bb32220981ffd99f",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "published_at": "2026-12-18T02:29:37+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "e5f0b4156fa3d4de",
+    "title_hash": "40832d18cc536939",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "published_at": "2026-12-18T02:09:35+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "96e93181cf895db7",
+    "title_hash": "b7e73fa11d6fef35",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "published_at": "2026-12-18T02:00:31+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "0cdb6ac63772f77f",
+    "title_hash": "f589952143217ec2",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "summary": "Claude can also now live translate a conversation with another person",
+    "published_at": "2026-12-18T02:00:08+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "aa3ea7c82288f40e",
+    "title_hash": "ef2da585a3a4f4ad",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "published_at": "2026-12-18T01:42:57+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "1469eee7245802b5",
+    "title_hash": "ea0c9b7ddcf0f731",
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "published_at": "2026-12-18T01:00:00+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "a12bc9dd0fdde736",
+    "title_hash": "aae4e0fe7e923bf2",
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "published_at": "2026-12-17T23:21:16+08:00",
+    "created_at": "2026-12-18 06:51:42"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "e8802cddc07290ff",
+    "title_hash": "6c190922e58c9377",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+    "published_at": "2026-12-17T22:30:22+08:00",
+    "created_at": "2026-12-18 06:51:42"
   }
 ]
