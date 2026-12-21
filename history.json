@@ -1,406 +1,6 @@
 [
   {
     "source": "量子位",
-    "url_hash": "18947798a7570fbe",
-    "title_hash": "7f184f6585f468bc",
-    "title": "2万+大学生涌入CANN开源社区搞开发",
-    "url": "https://www.qbitai.com/2026/12/517230.html",
-    "summary": "调库侠的尽头是手搓算子",
-    "published_at": "2026-12-14T16:29:25+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "e044cb858227c9d1",
-    "title_hash": "90a3670f4c8eeb6b",
-    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-    "url": "https://www.qbitai.com/2026/12/517224.html",
-    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-    "published_at": "2026-12-14T15:38:20+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "d42826bf21307ef4",
-    "title_hash": "882569853f6d3deb",
-    "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/517194.html",
-    "summary": "“智效比”是模型落地的关键",
-    "published_at": "2026-12-14T15:28:29+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "f8023007628903f8",
-    "title_hash": "7f5a4e967f888457",
-    "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-    "url": "https://www.qbitai.com/2026/12/517193.html",
-    "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-    "published_at": "2026-12-14T15:27:50+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "662ef4042c17a829",
-    "title_hash": "0ad3881de02f057d",
-    "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
-    "url": "https://www.qbitai.com/2026/12/517161.html",
-    "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
-    "published_at": "2026-12-14T15:20:58+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "3f3997856a76ca9f",
-    "title_hash": "fc490271956e6680",
-    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
-    "url": "https://www.qbitai.com/2026/12/517135.html",
-    "summary": "Infra要从GPU Maxxing转向Token Maxxing",
-    "published_at": "2026-12-14T15:10:12+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "1c429eabdac3b5de",
-    "title_hash": "f2c31bf8a97441b9",
-    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
-    "url": "https://www.qbitai.com/2026/12/517110.html",
-    "summary": "告别Session牢笼",
-    "published_at": "2026-12-14T14:40:07+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "7199d5bee27d643a",
-    "title_hash": "497e4f11b27f3197",
-    "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
-    "url": "https://www.qbitai.com/2026/12/517059.html",
-    "summary": "新车国内直接挂“尊界”标",
-    "published_at": "2026-12-14T14:10:51+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "c807f897bb6ebdb8",
-    "title_hash": "3596ce91b5c0b64b",
-    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
-    "url": "https://www.qbitai.com/2026/12/517036.html",
-    "summary": "让Agent主动适应人的习惯",
-    "published_at": "2026-12-14T12:51:49+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
-    "url_hash": "c7d36dbe6965eb00",
-    "title_hash": "87f0977c6e90cf00",
-    "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
-    "url": "https://www.qbitai.com/2026/12/517024.html",
-    "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
-    "published_at": "2026-12-14T12:36:32+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "5afc964fae066510",
-    "title_hash": "5da8c33f78c5f5a0",
-    "title": "若羽臣靠品牌管理带动高速增长 但营销代价也不菲",
-    "url": "https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644",
-    "summary": "公司去年收入接近翻倍，但由于斥巨资发展自有品牌，销售及营销开支增长逾两倍。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "ba87cd87cec3991e",
-    "title_hash": "1269f3ee62dff198",
-    "title": "梁杰财纽约遇害案：治安、司法与族群身份的三重拷问",
-    "url": "https://www.ftchinese.com/story/63546d37-6cb9-4dd6-a7ae-624119de5931",
-    "summary": "杜毓斌：要让这场悲剧真正催生改变，必须跳出“严刑峻法民粹主义”与“放任自流式宽容”的二元陷阱，重新思考青少年暴力累犯的问责边界、公共交通安全改善、青少年学校和社会教育等方面，回到具体而扎实的制度修补上。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "e754c043bccc7bb2",
-    "title_hash": "4ee194d065fb7188",
-    "title": "一周世界舆论聚焦：中美俄拟构建战略稳定关系",
-    "url": "https://www.ftchinese.com/story/fde0e183-51ef-47ff-b757-fef7d23454d8",
-    "summary": "曹辛：特朗普政府有意在其任期剩余时间里继续与中国政府合作。中美俄三国会有矛盾，但会对彼此间的矛盾进行管控。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "fe70abc29173cf63",
-    "title_hash": "fc23b8b189e99274",
-    "title": "“矫治优先”还是加强打击犯罪？——从纽约华人抗议浪潮看美国刑事司法理念之争",
-    "url": "https://www.ftchinese.com/story/f2016961-ebdd-4c33-869d-86d8a7f7b042",
-    "summary": "孙昱：这次抗议展现了美国华人社区空前的社会动员能力，但如何在坚持自身公共安全诉求的同时，与其他族裔及政治群体建立共识，将是华人社区面临的更为复杂的挑战。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "30241dc480e04966",
-    "title_hash": "a6fe777dafe5e6fe",
-    "title": "谁在制造世界？——制造业，全球经济不能失去的根基",
-    "url": "https://www.ftchinese.com/story/e225fda1-2c4e-4e0b-8c3f-ab5c755960c8",
-    "summary": "剑桥大学制造研究院院长明沙尔指出，强大的制造能力需要时间建立，也需要持续培育，而制造能力的延续，也取决于年轻人是否愿意选择制造业。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "5433b978e8dce2b0",
-    "title_hash": "d58e714c52860a4e",
-    "title": "中美关系是否已经触底？脆弱的平衡能维持多久？",
-    "url": "https://www.ftchinese.com/story/1625b92b-a4cf-43af-a76f-63abaa1436ba",
-    "summary": "冯郁青：乔治•H•W•布什中美关系基金会主席兼首席执行官方大为受访认为，中美关系正出现近年来少见的积极变化，但结构性分歧、特朗普政策的不确定性以及双方对彼此战略意图的误判，仍可能随时打破脆弱的平衡。",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "f808e3f16b8de0b0",
-    "title_hash": "d720a7b543d8c119",
-    "title": "Algorithmic Wage Experiments Destabilize Nursing",
-    "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-    "summary": "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay Comments URL: https://news.ycombinator.com/item?id=50891230 Points: 21 # Comments: 3",
-    "published_at": "2026-12-14T23:22:01+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "a4dd171da1dc7ba2",
-    "title_hash": "04479b5f80edf4d2",
-    "title": "Service Degradation on Microsoft 365",
-    "url": "https://status.cloud.microsoft/#2026-12-14",
-    "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 16 # Comments: 4",
-    "published_at": "2026-12-14T23:21:29+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "00ef6a590a774a61",
-    "title_hash": "9cb41ef3a5cdcc33",
-    "title": "Show HN: Pomar – Small, fast compiling, system programming language",
-    "url": "https://bbodi.github.io/pomarlang/",
-    "summary": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole language guide is Comments URL: https://news.ycombinator.com/item?id=50891170 Points: 6 # Comments: 0",
-    "published_at": "2026-12-14T23:18:16+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ed3bb3fe42c5d53d",
-    "title_hash": "15dd4924775eedc3",
-    "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-    "url": "https://www.mjanssen.nl/devbeacon/",
-    "summary": "Article URL: https://www.mjanssen.nl/devbeacon/ Comments URL: https://news.ycombinator.com/item?id=50891117 Points: 4 # Comments: 0",
-    "published_at": "2026-12-14T23:15:28+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "c2321ded358f3627",
-    "title_hash": "916aea3344b1acc2",
-    "title": "If Lisp and C made a super-baby",
-    "url": "https://x2c-lang.dev/",
-    "summary": "Article URL: https://x2c-lang.dev/ Comments URL: https://news.ycombinator.com/item?id=50891104 Points: 15 # Comments: 0",
-    "published_at": "2026-12-14T23:14:48+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "bfe38cdf90e0bf26",
-    "title_hash": "b5b3c9f11d683fbc",
-    "title": "Force People to Form Models",
-    "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-    "summary": "Article URL: https://bugsingrass.substack.com/p/some-things-i-noticed-taing Comments URL: https://news.ycombinator.com/item?id=50890881 Points: 5 # Comments: 0",
-    "published_at": "2026-12-14T23:00:08+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "149d1adbdffa5945",
-    "title_hash": "abb5e3471da629a7",
-    "title": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
-    "url": "https://p3dk.com/",
-    "summary": "Article URL: https://p3dk.com/ Comments URL: https://news.ycombinator.com/item?id=50890802 Points: 7 # Comments: 0",
-    "published_at": "2026-12-14T22:54:06+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "cfcf886565751b02",
-    "title_hash": "b82f8e91344be32b",
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "url": "https://news.ycombinator.com/item?id=50890747",
-    "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. I absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an empty husk going to work while seeing the writing on the wall and it's terrible. Comments URL: https://news.ycombinator.com/item?id=50890747 Points: 87 # Comments: 120",
-    "published_at": "2026-12-14T22:50:12+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "dbaeb5fb8dd73531",
-    "title_hash": "54ce123302037d8a",
-    "title": "An O(N) implicit representation for the Koch Snowflake",
-    "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-    "summary": "Article URL: https://www.mattkeeter.com/blog/2026-11-23-snowflake/ Comments URL: https://news.ycombinator.com/item?id=50890715 Points: 10 # Comments: 0",
-    "published_at": "2026-12-14T22:47:50+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "a10b8a8c8a6e1962",
-    "title_hash": "ee8c2c1d18651bb0",
-    "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-    "url": "https://github.com/gnawbit/tabretake",
-    "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit/tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo: https://github.com/gnawbit/tabretake Comments URL: https://news.ycombinator.com/item?id=50890206 Points: 7 # Comments: 0",
-    "published_at": "2026-12-14T22:10:09+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "908a674de2a7a464",
-    "title_hash": "e32cb302bdb788da",
-    "title": "GPUI Kit 1.0",
-    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-    "summary": "Article URL: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 Comments URL: https://news.ycombinator.com/item?id=50890140 Points: 21 # Comments: 2",
-    "published_at": "2026-12-14T22:04:36+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "eb9d0672f7ab024d",
-    "title_hash": "96a2301d9ba6f7d9",
-    "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-    "url": "https://github.com/rafaelfranca/rails-formal",
-    "summary": "Article URL: https://github.com/rafaelfranca/rails-formal Comments URL: https://news.ycombinator.com/item?id=50890071 Points: 11 # Comments: 3",
-    "published_at": "2026-12-14T22:00:42+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b226f23f9be6d921",
-    "title_hash": "f82fbe28889def99",
-    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-    "summary": "Article URL: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214 Comments URL: https://news.ycombinator.com/item?id=50890044 Points: 13 # Comments: 3",
-    "published_at": "2026-12-14T21:59:18+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "47591f5dc35774df",
-    "title_hash": "59b39b96d632f7ea",
-    "title": "AI Wealth Is Transforming Philanthropy",
-    "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-    "summary": "Article URL: https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy Comments URL: https://news.ycombinator.com/item?id=50889685 Points: 8 # Comments: 0",
-    "published_at": "2026-12-14T21:32:39+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "6f8698ff1cbbd5e6",
-    "title_hash": "7d5d0315eb96c2d1",
-    "title": "Has the tech industry just gone mad?",
-    "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-    "summary": "Article URL: https://slissner.com/posts/has-the-tech-industry-just-gone-mad/ Comments URL: https://news.ycombinator.com/item?id=50889591 Points: 33 # Comments: 33",
-    "published_at": "2026-12-14T21:26:22+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b450e4ba86b2f2c9",
-    "title_hash": "d73faaf1c96b9d69",
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
-    "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 161 # Comments: 89",
-    "published_at": "2026-12-14T20:58:59+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "289eaaa56b94bb30",
-    "title_hash": "a05307038c3603d5",
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 840 # Comments: 420",
-    "published_at": "2026-12-14T20:40:17+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "dd59c174d6fde3b2",
-    "title_hash": "4aeabde360f601cb",
-    "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-    "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-    "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ Comments URL: https://news.ycombinator.com/item?id=50888828 Points: 41 # Comments: 33",
-    "published_at": "2026-12-14T20:20:10+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1152d58e81da04a9",
-    "title_hash": "043db49e1092437e",
-    "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-    "url": "https://clackety.hunvreus.workers.dev/",
-    "summary": "I used this in https://classy.md initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing. Comments URL: https://news.ycombinator.com/item?id=50888820 Points: 37 # Comments: 16",
-    "published_at": "2026-12-14T20:19:32+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "9325053117672ade",
-    "title_hash": "a969dfc5f73a7251",
-    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-    "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 979 # Comments: 146",
-    "published_at": "2026-12-14T19:52:31+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "7d9bd49f7a3238b9",
-    "title_hash": "adf8f9b61c5e8646",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "published_at": "2026-12-14T05:51:05+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "147ee710fd9342b7",
-    "title_hash": "5efcdfeb9f06808c",
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "published_at": "2026-12-14T03:33:17+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "5c4642ceada79070",
-    "title_hash": "9818e775c7532a15",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "published_at": "2026-12-14T00:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "2cc31cfc78850576",
-    "title_hash": "563944483838188b",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "published_at": "2026-12-13T23:00:00+08:00",
-    "created_at": "2026-12-14 15:55:41"
-  },
-  {
-    "source": "量子位",
     "url_hash": "3c95f633be4c82c2",
     "title_hash": "5731d151fde23b76",
     "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -2778,5 +2378,385 @@
     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "published_at": "2026-12-20T04:05:57+08:00",
     "created_at": "2026-12-20 06:43:29"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "9d394577f74c7735",
+    "title_hash": "6def0dfd5223c011",
+    "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+    "url": "https://www.qbitai.com/2026/12/518200.html",
+    "summary": "模型与硬件的协同边界，正在被重新定义",
+    "published_at": "2026-12-20T21:21:15+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "4b6ecefbf7093c8d",
+    "title_hash": "c589c08a0230e8be",
+    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+    "url": "https://www.qbitai.com/2026/12/518186.html",
+    "summary": "从算得更少转向硬件代价最小",
+    "published_at": "2026-12-20T21:10:09+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "f95c494cabb3a345",
+    "title_hash": "3d200469637c1576",
+    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+    "url": "https://www.qbitai.com/2026/12/518072.html",
+    "summary": "俄罗斯方块专治顶级AI",
+    "published_at": "2026-12-20T20:53:41+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "470abb04cc9eff81",
+    "title_hash": "631752fe37e8b69a",
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "url": "https://www.qbitai.com/2026/12/518024.html",
+    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+    "published_at": "2026-12-20T20:47:42+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "df3f1c3407cb9390",
+    "title_hash": "15eec836d0ae0dc0",
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "url": "https://www.qbitai.com/2026/12/518027.html",
+    "summary": "科学大模型正在突破人类感知极限",
+    "published_at": "2026-12-20T17:23:58+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "cc478f145964056d",
+    "title_hash": "4fd5af86772324a2",
+    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+    "url": "https://www.qbitai.com/2026/12/518025.html",
+    "summary": "一方客厅养一方机器人，专治买完吃灰",
+    "published_at": "2026-12-20T17:19:59+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "0f8047de9bc1caba",
+    "title_hash": "f8c768c808eeb60a",
+    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+    "url": "https://www.qbitai.com/2026/12/518022.html",
+    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+    "published_at": "2026-12-20T15:11:46+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "40dbc680574488fd",
+    "title_hash": "f36a8ff805e14f43",
+    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+    "url": "https://www.qbitai.com/2026/12/518015.html",
+    "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+    "published_at": "2026-12-20T15:04:25+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "5fc318916374df7c",
+    "title_hash": "6b4d821283dd3add",
+    "title": "当英国议会难以定义一只猫",
+    "url": "https://www.ftchinese.com/story/b548e154-2f0d-413b-ac58-a249aa19cc01",
+    "summary": "殷岳：《猫法案》几乎不存在真正的障碍，但就是难以落地。所谓的“公众咨询”，不断被异化成政治表演和程序道德。",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "03724e84552ca18e",
+    "title_hash": "d16cabc88e0a90d3",
+    "title": "一周世界舆论聚焦：日本“无核三原则”与韩美关系的变迁",
+    "url": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9",
+    "summary": "曹辛：日本从一段时间内试图冲击并修改“无核三原则”到上周的妥协，体现出其所受到的国内外舆论制约。同时韩美关系紧张，未来充满不确定性。",
+    "published_at": "2026-12-21T00:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "b15adb41167acba1",
+    "title_hash": "99a025f15ea16e97",
+    "title": "海外绿色债券融资能走多远？",
+    "url": "https://www.ftchinese.com/story/632737ab-cc1c-43db-96d0-eecce4b180b4",
+    "summary": "姜梦楠：从绿色主权债券到企业跨境融资，中国已在探索利用海外资本支持绿色发展。但这一融资渠道能否进一步拓展，仍面临市场和政策层面的限制。",
+    "published_at": "2026-12-20T00:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "73f229b5e1a80e80",
+    "title_hash": "128a7f82c6281423",
+    "title": "2026年，中国车企在欧洲不再只拼销量",
+    "url": "https://www.ftchinese.com/story/5f0a6e32-73c6-415b-af60-1e160f27e675",
+    "summary": "张冬方：相比凭借价格和性价比赢取市场，中国品牌向上突围高端市场的难度要大得多。",
+    "published_at": "2026-12-20T00:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "1b41e44d0e0b14aa",
+    "title_hash": "afd08beb623889b7",
+    "title": "尊界刹车门，通报不是终点",
+    "url": "https://www.ftchinese.com/story/39126861-80cb-4b7a-8d2b-3894d4342670",
+    "summary": "刘远举：虽然本次通报明确责任主体是江淮的设计环节，但公众很难把“华为高管表态”和“鸿蒙智行产品风波”完全切割。这也是华为及其合作方将长期面对的一个难题。",
+    "published_at": "2026-12-20T00:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "e056db767f824b7c",
+    "title_hash": "d3107d9b8560a53f",
+    "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+    "url": "https://mitncpulse.dev/",
+    "summary": "Article URL: https://mitncpulse.dev/ Comments URL: https://news.ycombinator.com/item?id=50986383 Points: 82 # Comments: 40",
+    "published_at": "2026-12-21T13:59:45+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "69c95e4df81dab47",
+    "title_hash": "121a9e3c1cd59e7a",
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 79 # Comments: 57",
+    "published_at": "2026-12-21T11:14:44+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "064df1c6b74dc3cc",
+    "title_hash": "ba3265c6695bd200",
+    "title": "Anthropic designed Rattle to prevent ML research",
+    "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+    "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 209 # Comments: 67",
+    "published_at": "2026-12-21T11:09:08+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "560c2baaa0bed3a5",
+    "title_hash": "f4dddcf1ce259748",
+    "title": "MIT IAP 2027",
+    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "summary": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 36 # Comments: 4",
+    "published_at": "2026-12-21T10:36:01+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b387314fee1592b9",
+    "title_hash": "c18c8d3347859f88",
+    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "url": "https://words.filippo.io/yubikey-agent-pqc/",
+    "summary": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 33 # Comments: 2",
+    "published_at": "2026-12-21T09:59:29+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "afb2377f7f434d43",
+    "title_hash": "f021508d4a0bc654",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 240 # Comments: 107",
+    "published_at": "2026-12-21T09:58:31+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "b766dab568d87064",
+    "title_hash": "7116f222880adf77",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 165 # Comments: 95",
+    "published_at": "2026-12-21T09:45:19+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "cc6ba3c13bfe226c",
+    "title_hash": "824fba3f04fc98e5",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 423 # Comments: 81",
+    "published_at": "2026-12-21T09:30:52+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c4a09bbe00e8fdee",
+    "title_hash": "fead6fb508ed369f",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 453 # Comments: 202",
+    "published_at": "2026-12-21T08:50:08+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "1c55496f1f977ce5",
+    "title_hash": "df7b1142a15ee0e9",
+    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+    "url": "https://news.ycombinator.com/item?id=50983558",
+    "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes SHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1 Resource MMSCR/MMS is 1,100 bytes in the build I have Arrays are at file offsets 0x108C0 / 0x108E0 Click check is at file offset 0xCB1E (VA 0x7641CB1E) To test this on your own copy: 1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress). 2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile): python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run: python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin 3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\". If anyone has seen this before, let me know in the comments. Comments URL: https://news.ycombinator.com/item?id=50983558 Points: 80 # Comments: 26",
+    "published_at": "2026-12-21T08:30:04+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "6ef090ea0c851934",
+    "title_hash": "04a85ce49e659f3f",
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 141 # Comments: 56",
+    "published_at": "2026-12-21T08:22:16+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "039676d6b71956bb",
+    "title_hash": "f034a329b4ea353f",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1155 # Comments: 562",
+    "published_at": "2026-12-21T07:50:36+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "7140ce13c31d14e9",
+    "title_hash": "5cee67e913b52c39",
+    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 173 # Comments: 94",
+    "published_at": "2026-12-21T07:18:37+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "13bf1cf846f5b04c",
+    "title_hash": "9d670a6989a8e05c",
+    "title": "Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "summary": "Article URL: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 212 # Comments: 183",
+    "published_at": "2026-12-21T07:00:07+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4768761055670047",
+    "title_hash": "abedd701e3f91d34",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 93 # Comments: 3",
+    "published_at": "2026-12-21T06:37:03+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "54467dc8d47f5aff",
+    "title_hash": "e95625f02bcaeb96",
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 74 # Comments: 5",
+    "published_at": "2026-12-21T04:53:11+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "cfe41e9e26c3a777",
+    "title_hash": "287bd00c66bdd4c0",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 652 # Comments: 174",
+    "published_at": "2026-12-21T03:52:05+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "99b4fe875c25f203",
+    "title_hash": "d423f04686dd7ba9",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 198 # Comments: 23",
+    "published_at": "2026-12-21T02:11:16+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c98798dac129daff",
+    "title_hash": "fc57d2fab6d31607",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 728 # Comments: 701",
+    "published_at": "2026-12-21T00:41:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "fdee3fd67833330c",
+    "title_hash": "55e70c70a3b142bb",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 2018: https://news.ycombinator.com/item?id=16007988 2017: none? 2016: https://news.ycombinator.com/item?id=10809767 2015: https://news.ycombinator.com/item?id=8822723 2014: https://news.ycombinator.com/item?id=6994370 2013: none? 2012: https://news.ycombinator.com/item?id=3395201 2011: https://news.ycombinator.com/item?id=1970023 2010: https://news.ycombinator.com/item?id=1025681 Comments URL: https://news.ycombinator.com/item?id=50977627 Points: 503 # Comments: 1086",
+    "published_at": "2026-12-20T23:06:01+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "1502e7ab6d694745",
+    "title_hash": "07f60d58cf0e41e0",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "published_at": "2026-12-21T09:00:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "3c8ab643b440952f",
+    "title_hash": "9608470436f26d0d",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "published_at": "2026-12-21T05:48:42+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "4792c1bb8f4a321a",
+    "title_hash": "71ce570b2be95d1d",
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "summary": "The House could take up the bill on Monday.",
+    "published_at": "2026-12-21T05:05:06+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "3856b089fcb2acaa",
+    "title_hash": "727d74930b67ce0b",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "published_at": "2026-12-21T01:26:34+08:00",
+    "created_at": "2026-12-21 07:28:45"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "e31198c1f048eeac",
+    "title_hash": "91f940e039d890d8",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "published_at": "2026-12-21T00:10:00+08:00",
+    "created_at": "2026-12-21 07:28:45"
   }
 ]
