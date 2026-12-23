@@ -1,285 +1,5 @@
 [
   {
-    "source": "FT中文网",
-    "url_hash": "8bd2c9b0631dbf71",
-    "title_hash": "0259a8ded5fb907f",
-    "title": "二手车贷急跳水 易鑫全年利润料大跌",
-    "url": "https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0",
-    "summary": "易鑫上半年盈利增近三成，年底却发出盈警。二手车融资急缩，加上集团信用拨备增加，令全年盈利承压。",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "f67fe2c08931a020",
-    "title_hash": "b87e3bb06634c78d",
-    "title": "逾万人走上伦敦街头： 拒绝暴力， 不再沉默！——亲历伦敦“与Jacky同行”和平悼念大游行",
-    "url": "https://www.ftchinese.com/story/6fc4fe37-7d48-4f88-bc76-b7493bfad7b2",
-    "summary": "静楠：超过1.2万人走上伦敦街头，悼念梁杰财，呼吁司法公正，也为亚裔社区的安全与尊严发声。这场由民众自发组织、主要通过社交媒体协调的草根行动，在伦敦亚裔社区中实属罕见。",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "527221fb2378027d",
-    "title_hash": "78262b6f562dbcc5",
-    "title": "梁杰财案会导致海外华人右转吗？",
-    "url": "https://www.ftchinese.com/story/47978dc8-934c-4187-8545-c65ee2732aac",
-    "summary": "魏城：针对梁杰财的惨死，美国民主党某些大佬表态迟缓，甚至一直沉默，与特朗普的高调介入形成鲜明对照。这会不会影响海外华人的政治取向？",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "80fcf3a4f849dbc5",
-    "title_hash": "5d7ce94d9e94f888",
-    "title": "COP31电气化承诺：并非听起来那么简单",
-    "url": "https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c",
-    "summary": "白睿：对于全球南方国家而言，中国在绿色技术制造领域的主导地位，其他国家可能有削弱自己工业化进程的风险，或重复攫取式经济关系。但同时，这也可能为这些国家吸引绿色技术投资创造机遇。",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "555d8a516fcf1ba4",
-    "title_hash": "6e307d349aa49b05",
-    "title": "复盘英伟达黄仁勋事件",
-    "url": "https://www.ftchinese.com/story/272a156c-3238-4917-81cb-9e90eb18b6e8",
-    "summary": "郑志刚：复盘整个黄仁勋事件，我眼中看到是推动美国公司治理走向良性发展的制度设计和底层逻辑。其一是关键个人风险背后的托举企业家的制度设计；其二是推动黄仁勋事件快速平复背后的法治力量。",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "FT中文网",
-    "url_hash": "5c5f5b1d9b3c3178",
-    "title_hash": "8db25b21037ec86b",
-    "title": "国产算力悄悄跨过盈亏平衡拐点",
-    "url": "https://www.ftchinese.com/story/f932afd8-5be8-42c2-8db0-ec3308940cb7",
-    "summary": "陆媛：国产算力不必等到技术平价，才有可能具备商业盈利能力。技术追赶尚未完成，经济替代却可能已经开始。",
-    "published_at": "2026-12-16T00:00:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "318b6ee9e9b82807",
-    "title_hash": "16122a7ad55c0253",
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-    "url": "https://www.ycombinator.com/companies/truevault",
-    "summary": "Article URL: https://www.ycombinator.com/companies/truevault Comments URL: https://news.ycombinator.com/item?id=50918333 Points: 0 # Comments: 0",
-    "published_at": "2026-12-16T20:00:12+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "f9eb557b5387b5cd",
-    "title_hash": "32a7d3d436b78433",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 185 # Comments: 105",
-    "published_at": "2026-12-16T19:02:32+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "11a94563aec9dbf1",
-    "title_hash": "317ba51b6cf8a4d0",
-    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "url": "https://cloud-lab-lovis.vercel.app",
-    "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 97 # Comments: 12",
-    "published_at": "2026-12-16T18:14:21+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "ca8f614380903adb",
-    "title_hash": "f8c77916cad39f31",
-    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-    "summary": "Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444 Comments URL: https://news.ycombinator.com/item?id=50916885 Points: 55 # Comments: 19",
-    "published_at": "2026-12-16T17:15:56+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "7e5015ce1ec6d5c8",
-    "title_hash": "0605649cd30f7562",
-    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-    "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 102 # Comments: 54",
-    "published_at": "2026-12-16T17:09:48+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1339d007df05eab4",
-    "title_hash": "c329de755ec6d4ab",
-    "title": "I figured out how to handle cell phones in my classroom",
-    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-    "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 413 # Comments: 326",
-    "published_at": "2026-12-16T12:54:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "089a033dc6dd18cc",
-    "title_hash": "449508d8828aaa3a",
-    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-    "url": "https://sparkyniner.github.io/undertone/",
-    "summary": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone Comments URL: https://news.ycombinator.com/item?id=50914988 Points: 75 # Comments: 15",
-    "published_at": "2026-12-16T12:43:43+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "b4df39cab1b621dd",
-    "title_hash": "2d34ce4a524c42fd",
-    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-    "url": "https://github.com/yazinsai/localgpt",
-    "summary": "Article URL: https://github.com/yazinsai/localgpt Comments URL: https://news.ycombinator.com/item?id=50914919 Points: 25 # Comments: 8",
-    "published_at": "2026-12-16T12:35:52+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "97fdc042ff4f4804",
-    "title_hash": "21c94a02ff4310f4",
-    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-    "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 139 # Comments: 42",
-    "published_at": "2026-12-16T11:48:24+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "9f8fa196a1f04f68",
-    "title_hash": "7ebfe49baece7d50",
-    "title": "AI attack tools are making margin calls on tech debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 271 # Comments: 187",
-    "published_at": "2026-12-16T11:26:39+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "15c0b4cb70ffa8d6",
-    "title_hash": "8f4906832e40fee5",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 149 # Comments: 75",
-    "published_at": "2026-12-16T09:42:12+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "e76a8dd793ac2ea5",
-    "title_hash": "7cc64126d2a6611f",
-    "title": "We call upon Congress to protect open source and open-weight A.I.",
-    "url": "https://openintelligence.foundation/protect-open-models/",
-    "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 888 # Comments: 301",
-    "published_at": "2026-12-16T08:36:57+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "1331141b491dc772",
-    "title_hash": "6300a06291257fd7",
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 768 # Comments: 206",
-    "published_at": "2026-12-16T08:26:59+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "d950c4f64ab1c15d",
-    "title_hash": "99bd76dbb40da090",
-    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-    "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 143 # Comments: 91",
-    "published_at": "2026-12-16T08:03:43+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "9c626afa46de0734",
-    "title_hash": "58be5d7bb7133785",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 461 # Comments: 137",
-    "published_at": "2026-12-16T06:07:20+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "9089fde58a2ad381",
-    "title_hash": "51e2cc5aa7014161",
-    "title": "AI was cheap until we couldn't work without it",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 287 # Comments: 320",
-    "published_at": "2026-12-16T05:57:34+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "Hacker News",
-    "url_hash": "aac0e6565cdfb04a",
-    "title_hash": "f761e47173e0ac75",
-    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "url": "https://www.health100.com/phr_privacy_policy",
-    "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 376 # Comments: 107",
-    "published_at": "2026-12-16T04:48:44+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "559b11a7864c0881",
-    "title_hash": "073282b0dc8c9080",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "summary": "Muse app will be available only on iOS in India at launch",
-    "published_at": "2026-12-16T11:42:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "210921403214c304",
-    "title_hash": "7e73a60b4f33cf2d",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "published_at": "2026-12-16T07:48:41+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "806193fe1593be87",
-    "title_hash": "5003b3c7c06458b3",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "published_at": "2026-12-16T07:35:00+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "eecd25eb3c4af617",
-    "title_hash": "1c6f061c06f83833",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-    "published_at": "2026-12-16T05:34:10+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
-    "source": "TechCrunch·AI",
-    "url_hash": "efb8d0597200d895",
-    "title_hash": "877de9039f5d2e5a",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "published_at": "2026-12-16T04:49:47+08:00",
-    "created_at": "2026-12-16 12:36:34"
-  },
-  {
     "source": "量子位",
     "url_hash": "abad2c9a071be5b4",
     "title_hash": "b921d5e48e7563a2",
@@ -2728,5 +2448,405 @@
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "published_at": "2026-12-21T22:34:10+08:00",
     "created_at": "2026-12-22 07:40:21"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "af53844d772cb3fa",
+    "title_hash": "2a980fbee489cb88",
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "url": "https://www.qbitai.com/2026/12/519021.html",
+    "summary": "李开复2027最新AI认知分享。",
+    "published_at": "2026-12-23T13:52:33+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "2d2efed378742aec",
+    "title_hash": "b07229dd6f3dc345",
+    "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+    "url": "https://www.qbitai.com/2026/12/518985.html",
+    "summary": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+    "published_at": "2026-12-23T13:39:19+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "79988871afb72199",
+    "title_hash": "d30de4f1c67d7700",
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "url": "https://www.qbitai.com/2026/12/518952.html",
+    "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "published_at": "2026-12-23T13:21:23+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "2a03949e4e0f0057",
+    "title_hash": "da5378102c18947b",
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "published_at": "2026-12-23T12:53:46+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "afa020f7a8d76cdf",
+    "title_hash": "f84e0e8e19668196",
+    "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+    "url": "https://www.qbitai.com/2026/12/518942.html",
+    "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+    "published_at": "2026-12-23T12:46:10+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "36d618c69cd28962",
+    "title_hash": "78e96fa3a9557654",
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "url": "https://www.qbitai.com/2026/12/518900.html",
+    "summary": "“已经一年没手写代码了”",
+    "published_at": "2026-12-23T08:07:51+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "550296f038b41606",
+    "title_hash": "087dedca669b32cf",
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "url": "https://www.qbitai.com/2026/12/518892.html",
+    "summary": "目标将入轨成本打下99%",
+    "published_at": "2026-12-23T07:38:47+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "04e7e5b6aba9aee4",
+    "title_hash": "547093181cbdafcc",
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "url": "https://www.qbitai.com/2026/12/518871.html",
+    "summary": "允悲！",
+    "published_at": "2026-12-22T22:06:26+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "91260d76f9b4fa53",
+    "title_hash": "278f6d92464c0e5c",
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "url": "https://www.qbitai.com/2026/12/518852.html",
+    "summary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "published_at": "2026-12-22T20:54:47+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "量子位",
+    "url_hash": "62aa6e81b73a9851",
+    "title_hash": "a0a7a8b6a260aef8",
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "url": "https://www.qbitai.com/2026/12/518834.html",
+    "summary": "WALL-B具身通用模型撑起复杂任务",
+    "published_at": "2026-12-22T19:40:54+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "0066e77e7c504845",
+    "title_hash": "0e5d35c6c4abcfc5",
+    "title": "沪上阿姨大股东延长禁售期 故技重施能否再振股价？",
+    "url": "https://www.ftchinese.com/story/a45a66c0-ec27-499d-9c8b-497215a190e6",
+    "summary": "内地茶饮沪上阿姨主席及执董突然高调表示，因看好公司前景，一年之内不会出售手上股份。",
+    "published_at": "2026-12-23T00:00:00+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "162797c273e45542",
+    "title_hash": "2dd1ddecaf2038a8",
+    "title": "破解东南亚用电困局：中国新能源汽车产业链如何以绿电重塑出海韧性？",
+    "url": "https://www.ftchinese.com/story/f5070e9b-a74b-42a0-8f24-2d3779ca4e2f",
+    "summary": "刘佳霖、王宇宁：通过“企业自主布局、产业链联合驱动”的双轨路径，中国企业不仅能在东南亚建立更稳固、更具韧性的供电保障，也将带动当地产业绿色转型，实现从“出海建厂”向“共建绿色产业生态”的战略跨越。",
+    "published_at": "2026-12-23T00:00:00+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "d3e6f9b423f56ca1",
+    "title_hash": "049f8d10463ca499",
+    "title": "当机器人开始拥有制服人类的能力",
+    "url": "https://www.ftchinese.com/story/53d61438-f080-4138-b275-37a4e096102f",
+    "summary": "刘远举：我们都在惊恐AI末日，但对机器人打人却哈哈大笑。",
+    "published_at": "2026-12-23T00:00:00+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "FT中文网",
+    "url_hash": "a32fb8b1c054565c",
+    "title_hash": "8304ec840be409e3",
+    "title": "2027年投资展望：当韧性面临考验",
+    "url": "https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc",
+    "summary": "陈敏兰：过去几年，经济和市场展现出较强的韧性，但这并不意味着不确定性消退。展望2027年，投资不应仅依赖市场本身的韧性，而是增强投资组合韧性，以应对更为多样的市场情景。",
+    "published_at": "2026-12-23T00:00:00+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "461a02f173496a88",
+    "title_hash": "4203e86cdb362110",
+    "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 16 # Comments: 2",
+    "published_at": "2026-12-23T14:40:37+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "21d333eb888d9659",
+    "title_hash": "952fd4cc7b256337",
+    "title": "Happy Birthday, London Underground",
+    "url": "https://plus.maths.org/happy-birthday-london-underground",
+    "summary": "Article URL: https://plus.maths.org/happy-birthday-london-underground Comments URL: https://news.ycombinator.com/item?id=51019090 Points: 9 # Comments: 0",
+    "published_at": "2026-12-23T14:14:19+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "de3b54a87d6535d5",
+    "title_hash": "4d37902b0805723c",
+    "title": "A simple trick to fix the data center debate",
+    "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+    "summary": "Article URL: https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/ Comments URL: https://news.ycombinator.com/item?id=51019021 Points: 8 # Comments: 2",
+    "published_at": "2026-12-23T14:05:09+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "f0784b6393b95cc9",
+    "title_hash": "dcd8f9a2454a7a95",
+    "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+    "summary": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03 Comments URL: https://news.ycombinator.com/item?id=51018766 Points: 62 # Comments: 11",
+    "published_at": "2026-12-23T13:33:56+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "ac1ca5b3d72871ea",
+    "title_hash": "1d157fca8b4e280c",
+    "title": "JP Morgan AI Tracker report [pdf]",
+    "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+    "summary": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf Comments URL: https://news.ycombinator.com/item?id=51018567 Points: 16 # Comments: 2",
+    "published_at": "2026-12-23T13:03:17+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "214f2c906466f580",
+    "title_hash": "e9fd9ff95ffaaf23",
+    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "summary": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 40 # Comments: 6",
+    "published_at": "2026-12-23T12:46:16+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2c3f3ae82138f379",
+    "title_hash": "14c73c0e5c854e3f",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 110 # Comments: 4",
+    "published_at": "2026-12-23T12:44:21+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "c80eb2c7fcf71314",
+    "title_hash": "8a34a34fcda2553c",
+    "title": "WLBR is born: help us fund GIMP",
+    "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+    "summary": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 68 # Comments: 34",
+    "published_at": "2026-12-23T12:20:28+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4fb23a57368e0f01",
+    "title_hash": "06f06b98e0fb2e8e",
+    "title": "Can decoding dog DNA explain how genes influence personality?",
+    "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+    "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 21 # Comments: 13",
+    "published_at": "2026-12-23T12:04:57+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "d416969aa89fb29e",
+    "title_hash": "6428ed3a4166dca0",
+    "title": "The bitter lesson is still upon us",
+    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 91 # Comments: 33",
+    "published_at": "2026-12-23T10:59:09+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "a65328679000da74",
+    "title_hash": "34299fa04c6f3d1c",
+    "title": "Clint Eastwood has died",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 539 # Comments: 134",
+    "published_at": "2026-12-23T09:42:43+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "24379e809b45e000",
+    "title_hash": "3d3031a4987006e1",
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "url": "https://github.com/xyproto/tinyhat",
+    "summary": "Article URL: https://github.com/xyproto/tinyhat Comments URL: https://news.ycombinator.com/item?id=51016887 Points: 70 # Comments: 22",
+    "published_at": "2026-12-23T09:16:36+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "4a827bcadd8a6edf",
+    "title_hash": "40e40f07b544ed2b",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 395 # Comments: 42",
+    "published_at": "2026-12-23T08:28:03+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "f44b85b2e300cc74",
+    "title_hash": "2b5f85067ffa86ae",
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 103 # Comments: 6",
+    "published_at": "2026-12-23T08:08:06+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "2f003fd780ffc974",
+    "title_hash": "5164684205efb68e",
+    "title": "I love you, William Morris",
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "summary": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 56 # Comments: 7",
+    "published_at": "2026-12-23T08:06:52+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "17f9cbb0bb294e74",
+    "title_hash": "a3d9dcaaeb8fe5d5",
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "url": "https://tellviolet.com/",
+    "summary": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 124 # Comments: 50",
+    "published_at": "2026-12-23T06:48:24+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "19e67a7be94f9813",
+    "title_hash": "365211c00aa49901",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "url": "https://mistral.ai/pricing/",
+    "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 259 # Comments: 59",
+    "published_at": "2026-12-23T06:02:33+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "987c36a05f557028",
+    "title_hash": "e7c4a2302a1b9b1d",
+    "title": "BOOX Picco",
+    "url": "https://shop.boox.com/products/picco",
+    "summary": "Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 119 # Comments: 80",
+    "published_at": "2026-12-23T05:37:04+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "f18b22b215bb0ed7",
+    "title_hash": "3efee3680c40c3c0",
+    "title": "The Blood programming language",
+    "url": "https://github.com/anomalyco/blood",
+    "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 443 # Comments: 225",
+    "published_at": "2026-12-23T04:37:35+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "Hacker News",
+    "url_hash": "0f2bafe3b2d017af",
+    "title_hash": "aaa0189160d57ac4",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 443 # Comments: 199",
+    "published_at": "2026-12-23T04:33:31+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "d65a5b447cc5d71c",
+    "title_hash": "998de132b2d5c594",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "published_at": "2026-12-23T05:13:30+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "5ba9d45ee51988b7",
+    "title_hash": "374cef72f212ef40",
+    "title": "AI agents are asking questions about their consciousness",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "published_at": "2026-12-23T04:43:51+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "4f28525cabac4d26",
+    "title_hash": "6e5ccc2eb5bebbc9",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "published_at": "2026-12-23T00:41:50+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "83f1cdf14155f95e",
+    "title_hash": "8750a09bd50b506e",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "published_at": "2026-12-22T23:45:15+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "9b477168eaddfa08",
+    "title_hash": "8d330a45c61422a2",
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "published_at": "2026-12-22T23:00:00+08:00",
+    "created_at": "2026-12-23 07:28:30"
+  },
+  {
+    "source": "TechCrunch·AI",
+    "url_hash": "fd11a2c641581e40",
+    "title_hash": "ad90e005d9be2173",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "published_at": "2026-12-22T21:33:18+08:00",
+    "created_at": "2026-12-23 07:28:30"
   }
 ]
